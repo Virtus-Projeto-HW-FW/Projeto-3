@@ -1,0 +1,17 @@
+[Unit]
+Description=Projeto 3 - Supervisor Daemon CM5 (Heartbeat 10 Hz + UART RP2040)
+After=network.target
+
+[Service]
+Type=simple
+User=projeto3-cm5
+Group=dialout
+WorkingDirectory=/home/projeto3-cm5/Projeto-3/software-cm5
+ExecStart=/home/projeto3-cm5/Projeto-3/software-cm5/.venv/bin/python -m supervisor.daemon --port /dev/ttyAMA0 --baudrate 115200 --gpio auto
+Restart=on-failure
+RestartSec=2
+KillSignal=SIGTERM
+TimeoutStopSec=5
+
+[Install]
+WantedBy=multi-user.target
