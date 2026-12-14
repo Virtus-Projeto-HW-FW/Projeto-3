@@ -1,6 +1,7 @@
 Referencias: resposta dos divisores e buffers a degrau
-* Projeto CM5 R6, 15 V, conector de duas vias.
-* Referencias ideais com degraus impostos; nao valida partida, ruido ou estabilidade do ADR431 e DAC80504.
+* Referencias ideais com degraus impostos; nao valida partida, ruido ou estabilidade do ADR431 e do DAC80504.
+* Degraus de 2,5 V para 2,4 V aos 100 ms e de volta aos 130 ms, depois da acomodacao inicial.
+* Projeto CM5 V2.0 (revisao de projeto V2.7), entrada de 12 V no borne J200.
 .include "../modelos/OPA380_TI.lib"
 .include "../modelos/OPAx197_TI.lib"
 .include "../modelos/funcionais.lib"
@@ -11,11 +12,12 @@ V33 MCU_3V3 0 3.3
 VP P11 0 11
 VN N11 0 -11
 VSYS V5SYS 0 5.0714932127
-VREFA REF_ADC_RAW 0 PWL(0 2.5 10m 2.5 10.01m 2.4 40m 2.4 40.01m 2.5)
-R400 REF_ADC_RAW REF_ADC 1u
+VREFA REF_ADC_RAW 0 PWL(0 2.5 100m 2.5 100.01m 2.4 130m 2.4 130.01m 2.5)
+R400 REF_ADC_RAW REF_ADC 1m
 C400 REF_ADC 0 1u
 C401 REF_ADC 0 100n
-VREFD REF_DAC 0 PWL(0 2.5 10m 2.5 10.01m 2.4 40m 2.4 40.01m 2.5)
+VREFD REF_DAC 0 PWL(0 2.5 100m 2.5 100.01m 2.4 130m 2.4 130.01m 2.5)
+C603 REF_DAC 0 150n
 R602 REF_DAC MID_DIV 10.0k
 R603 MID_DIV 0 10.0k
 C604 MID_DIV 0 1u
@@ -26,6 +28,5 @@ R502 VDARK_DIV 0 10.0k
 C502 VDARK_DIV 0 1u
 C503 AVDD5 0 100n
 XU501 VDARK_DIV VDARK AVDD5 0 VDARK OPAx197
-.tran 20u 70m 0 20u
-
+.tran 20u 170m 0 20u
 .end

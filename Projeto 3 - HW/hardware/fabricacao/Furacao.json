@@ -1,0 +1,11 @@
+{
+  "SHA256_PcbDoc": "f09a7dfe4039a0f76fad544eeaec6d329825537e11abb9d478cadf45061da654",
+  "furos": 1013,
+  "vias": 908,
+  "menor_distancia_borda_a_borda_mm": 0.3052,
+  "par": [
+    "V179",
+    "V724"
+  ],
+  "criterio_mm": 0.3
+}

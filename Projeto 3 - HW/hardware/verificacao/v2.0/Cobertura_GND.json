@@ -1,0 +1,342 @@
+{
+  "SHA256_PcbDoc": "f09a7dfe4039a0f76fad544eeaec6d329825537e11abb9d478cadf45061da654",
+  "metodo": "Área de cada ilha de GND em L3 fora dos discos de raio 7 mm das vias GND da mesma ilha que atingem L2. Discos com 1024 vértices. Exclui pads passantes.",
+  "V26": {
+    "vias_total": 908,
+    "vias_GND": 450,
+    "vias_nos_dois_planos": 450,
+    "L3_area_mm2": 10753.2325,
+    "L3_fora_de_7mm_mm2": 4.93779,
+    "L3_maior_ilha_fora_de_7mm_mm2": 2.300411,
+    "por_ilha": [
+      {
+        "ilha_por_area": 1,
+        "area_mm2": 8387.073723,
+        "vias": 303,
+        "fora_mm2": 2.300411
+      },
+      {
+        "ilha_por_area": 2,
+        "area_mm2": 502.692116,
+        "vias": 39,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 3,
+        "area_mm2": 310.785425,
+        "vias": 10,
+        "fora_mm2": 0.195411
+      },
+      {
+        "ilha_por_area": 4,
+        "area_mm2": 283.765214,
+        "vias": 14,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 5,
+        "area_mm2": 204.661287,
+        "vias": 11,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 6,
+        "area_mm2": 173.727447,
+        "vias": 14,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 7,
+        "area_mm2": 117.50433,
+        "vias": 4,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 8,
+        "area_mm2": 106.041792,
+        "vias": 6,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 9,
+        "area_mm2": 90.607602,
+        "vias": 5,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 10,
+        "area_mm2": 90.285818,
+        "vias": 5,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 11,
+        "area_mm2": 87.299971,
+        "vias": 5,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 12,
+        "area_mm2": 82.959324,
+        "vias": 7,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 13,
+        "area_mm2": 62.266944,
+        "vias": 2,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 14,
+        "area_mm2": 37.089584,
+        "vias": 3,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 15,
+        "area_mm2": 36.828148,
+        "vias": 3,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 16,
+        "area_mm2": 33.189051,
+        "vias": 4,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 17,
+        "area_mm2": 28.843891,
+        "vias": 2,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 18,
+        "area_mm2": 26.640087,
+        "vias": 1,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 19,
+        "area_mm2": 20.386869,
+        "vias": 2,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 20,
+        "area_mm2": 17.493262,
+        "vias": 3,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 21,
+        "area_mm2": 13.722152,
+        "vias": 1,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 22,
+        "area_mm2": 10.509509,
+        "vias": 1,
+        "fora_mm2": 2.44197
+      },
+      {
+        "ilha_por_area": 23,
+        "area_mm2": 8.739655,
+        "vias": 1,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 24,
+        "area_mm2": 7.860823,
+        "vias": 1,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 25,
+        "area_mm2": 7.847018,
+        "vias": 1,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 26,
+        "area_mm2": 3.047586,
+        "vias": 1,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 27,
+        "area_mm2": 1.363844,
+        "vias": 1,
+        "fora_mm2": 0.0
+      }
+    ]
+  },
+  "V27": {
+    "vias_total": 908,
+    "vias_GND": 450,
+    "vias_nos_dois_planos": 450,
+    "L3_area_mm2": 10753.8455,
+    "L3_fora_de_7mm_mm2": 4.56827,
+    "L3_maior_ilha_fora_de_7mm_mm2": 1.930891,
+    "por_ilha": [
+      {
+        "ilha_por_area": 1,
+        "area_mm2": 8387.061629,
+        "vias": 303,
+        "fora_mm2": 1.930891
+      },
+      {
+        "ilha_por_area": 2,
+        "area_mm2": 502.692116,
+        "vias": 39,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 3,
+        "area_mm2": 373.677512,
+        "vias": 12,
+        "fora_mm2": 0.195411
+      },
+      {
+        "ilha_por_area": 4,
+        "area_mm2": 283.765215,
+        "vias": 14,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 5,
+        "area_mm2": 204.661287,
+        "vias": 11,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 6,
+        "area_mm2": 173.727447,
+        "vias": 14,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 7,
+        "area_mm2": 117.50433,
+        "vias": 4,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 8,
+        "area_mm2": 106.041792,
+        "vias": 6,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 9,
+        "area_mm2": 90.607602,
+        "vias": 5,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 10,
+        "area_mm2": 90.285818,
+        "vias": 5,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 11,
+        "area_mm2": 87.299971,
+        "vias": 5,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 12,
+        "area_mm2": 82.959324,
+        "vias": 7,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 13,
+        "area_mm2": 37.089584,
+        "vias": 3,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 14,
+        "area_mm2": 36.828149,
+        "vias": 3,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 15,
+        "area_mm2": 33.189051,
+        "vias": 4,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 16,
+        "area_mm2": 28.843891,
+        "vias": 2,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 17,
+        "area_mm2": 26.640087,
+        "vias": 1,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 18,
+        "area_mm2": 20.386869,
+        "vias": 2,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 19,
+        "area_mm2": 17.493262,
+        "vias": 3,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 20,
+        "area_mm2": 13.722152,
+        "vias": 1,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 21,
+        "area_mm2": 10.509509,
+        "vias": 1,
+        "fora_mm2": 2.44197
+      },
+      {
+        "ilha_por_area": 22,
+        "area_mm2": 8.739655,
+        "vias": 1,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 23,
+        "area_mm2": 7.860823,
+        "vias": 1,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 24,
+        "area_mm2": 7.847018,
+        "vias": 1,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 25,
+        "area_mm2": 3.047586,
+        "vias": 1,
+        "fora_mm2": 0.0
+      },
+      {
+        "ilha_por_area": 26,
+        "area_mm2": 1.363844,
+        "vias": 1,
+        "fora_mm2": 0.0
+      }
+    ]
+  }
+}

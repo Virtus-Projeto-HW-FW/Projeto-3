@@ -1,3 +1,13 @@
-Os arquivos OPA380_TI.lib e OPAx197_TI.lib sao modelos da Texas Instruments, obtidos das paginas oficiais indicadas em documentacao/fontes_modelos.json. Os cabecalhos de autoria, versao e condicoes de uso permanecem nos arquivos. Nao sao modelos criados para este projeto. Consulte esses cabecalhos antes de redistribuir ou modificar.
+Origem e condicoes de uso dos modelos (simulacoes da V2.0)
 
-funcionais.lib e o subcircuito OP_FUNC do caso 14 sao modelos comportamentais didaticos, escritos para estes ensaios, e nao modelos dos fabricantes dos componentes.
+OPA380_TI.lib e OPAx197_TI.lib sao macromodelos da Texas Instruments, baixados das paginas dos produtos OPA380 e OPA197 no site da TI (secao de modelos de simulacao). O OPA380 e o TIA (U500). O OPA197 aparece no buffer de VDARK (U501), no filtro do ADC (U502), no buffer de VMID_DAC (U601), nos drivers de BIAS (U700, U800 e U900) e no buffer de referencia da janela (U1100). Os cabecalhos de autoria, versao e condicoes de uso permanecem nos arquivos: OPA380, versao de 13/06/2011; OPAx197, versao Final 1.3 de 23/06/2022 (folha de dados SBOS737C). Nao sao modelos criados para este projeto. Consulte esses cabecalhos antes de redistribuir ou modificar.
+
+funcionais.lib reune modelos comportamentais didaticos, escritos para estes ensaios, e nao modelos dos fabricantes:
+- CMP_OC: comparador de coletor aberto (LM339 da janela e da supervisao das fontes);
+- MONO_FUNC: monoestavel do watchdog (CD74HCT123, U1000), com RX = 330 kohm e CX = 3,3 uF, tW nominal de 0,49 s;
+- LATCH_FUNC: trava de falha (SN74LVC1G74, U1002), com borda de MCU_ARM e zeramento por FAULT_N;
+- CONTATO e CHAVE_LOGICA: contatos dos reles e chaves ideais.
+
+O subcircuito OP_FUNC do caso 14 e o MZM do mesmo caso tambem sao didaticos. O DAC, as referencias, os reguladores (TMR 3-1223, LM317, LM337, LT1763 e TLV75533) e o estagio de potencia do AP64501 sao representados por fontes comportamentais e chaves ideais dentro de cada netlist.
+
+Esses modelos nao representam firmware, tolerancias, ruido, temperatura, rebote e tempo mecanico dos reles, atrasos de propagacao nem a malha de controle do buck.

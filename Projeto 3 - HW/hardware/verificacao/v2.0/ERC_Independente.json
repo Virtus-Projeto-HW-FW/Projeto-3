@@ -1,0 +1,122 @@
+{
+  "SHA256_PcbDoc": "f09a7dfe4039a0f76fad544eeaec6d329825537e11abb9d478cadf45061da654",
+  "motor": "Leitura independente de FileHeader dos SchDoc e Pads6 do PcbDoc",
+  "ERC_nativo_Altium": false,
+  "folhas": 17,
+  "unidades": [
+    "pinos",
+    "portas",
+    "fios",
+    "marcas_NoERC"
+  ],
+  "por_folha": {
+    "ADC.SchDoc": [
+      63,
+      15,
+      64,
+      14
+    ],
+    "Bias_I.SchDoc": [
+      46,
+      9,
+      52,
+      6
+    ],
+    "Bias_PHI.SchDoc": [
+      46,
+      10,
+      53,
+      6
+    ],
+    "Bias_Q.SchDoc": [
+      46,
+      10,
+      53,
+      6
+    ],
+    "CM5_Boot_USB.SchDoc": [
+      48,
+      13,
+      58,
+      3
+    ],
+    "CM5_GPIO.SchDoc": [
+      123,
+      21,
+      94,
+      51
+    ],
+    "CM5_HighSpeed.SchDoc": [
+      101,
+      4,
+      38,
+      68
+    ],
+    "DAC_Reference.SchDoc": [
+      47,
+      12,
+      57,
+      6
+    ],
+    "MCU_RP2040.SchDoc": [
+      144,
+      28,
+      158,
+      19
+    ],
+    "Notes.SchDoc": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "Power_Analog.SchDoc": [
+      69,
+      8,
+      76,
+      1
+    ],
+    "Power_Input_5V.SchDoc": [
+      67,
+      5,
+      73,
+      4
+    ],
+    "Power_Neg15.SchDoc": [
+      19,
+      4,
+      21,
+      2
+    ],
+    "Safety_Watchdog.SchDoc": [
+      93,
+      16,
+      106,
+      3
+    ],
+    "Safety_Window.SchDoc": [
+      82,
+      14,
+      94,
+      12
+    ],
+    "TIA.SchDoc": [
+      75,
+      4,
+      68,
+      14
+    ],
+    "Top_Level.SchDoc": [
+      0,
+      0,
+      173,
+      0
+    ]
+  },
+  "pinos_esquema": 1069,
+  "pinos_lista": 1069,
+  "erros_estruturais": [],
+  "divergencias_placa": [],
+  "extras": [],
+  "multiplas_saidas": {}
+}
