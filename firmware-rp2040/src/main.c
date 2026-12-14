@@ -146,7 +146,8 @@ static void core1_entry(void) {
             }
         }
 
-        if (link_active && (now_us - last_rx_us) > CM5_COMM_TIMEOUT_US) {
+        now_us = time_us_64();
+        if (link_active && now_us > last_rx_us && (now_us - last_rx_us) > CM5_COMM_TIMEOUT_US) {
             link_active = false;
             if (g_dev.mcu_arm || g_dev.state != SYS_STATE_IDLE_SAFE) {
                 g_dev.mcu_arm = false;
