@@ -11,6 +11,7 @@ pico_sdk_init()
 
 add_executable(firmware_rp2040
     src/main.c
+    src/uart_protocol.c
 )
 
 target_include_directories(firmware_rp2040 PRIVATE
@@ -18,15 +19,25 @@ target_include_directories(firmware_rp2040 PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/../common/include
 )
 
+set_source_files_properties(
+    src/main.c
+    src/uart_protocol.c
+    PROPERTIES COMPILE_OPTIONS "-Wall;-Wextra;-Werror;-Wdouble-promotion;-fsingle-precision-constant"
+)
+
 target_link_libraries(firmware_rp2040 PRIVATE
     pico_stdlib
+    pico_multicore
+    pico_bootrom
     hardware_gpio
     hardware_spi
     hardware_uart
+    hardware_watchdog
 )
 
-pico_enable_stdio_uart(firmware_rp2040 1)
-pico_enable_stdio_usb(firmware_rp2040 0)
+# ADR-001: stdio vai para USB; UART0 (GP0/GP1) fica exclusiva do protocolo binario
+pico_enable_stdio_uart(firmware_rp2040 0)
+pico_enable_stdio_usb(firmware_rp2040 1)
 
 pico_add_extra_outputs(firmware_rp2040)
 

@@ -58,8 +58,8 @@ class UartClient:
         self,
         port: str = "/dev/ttyAMA0",
         baudrate: int = 115200,
-        timeout: float = 0.2,
-        retries: int = 2,
+        timeout: float = 0.05,
+        retries: int = 3,
         serial_factory: Callable[..., Any] | None = None,
     ) -> None:
         self.port = port

@@ -16,6 +16,8 @@ def test_daemon_initialization():
 import sys
 from pathlib import Path
 
+import pytest
+
 common_path = Path(__file__).resolve().parents[2] / "common"
 if str(common_path) not in sys.path:
     sys.path.insert(0, str(common_path))
@@ -97,3 +99,10 @@ def test_daemon_arm_and_disarm_with_pty_emulator():
 def test_daemon_cli_mock_pty_runs_cleanly():
     exit_code = main(["--mock-pty", "--gpio", "memory", "--max-ticks", "4", "--poll-interval", "0.02"])
     assert exit_code == 0
+
+
+def test_daemon_cli_adr001_default_poll_interval():
+    from supervisor.daemon import build_arg_parser
+
+    args = build_arg_parser().parse_args([])
+    assert args.poll_interval == pytest.approx(0.1)

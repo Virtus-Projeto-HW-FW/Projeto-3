@@ -82,3 +82,18 @@ def test_pty_rp2040_emulator_roundtrip_over_real_pty():
             assert frames[0].msg_type is MsgType.READ_RESP
             assert frames[0].seq == 15
             assert decode_register_value(RegAddr.SYS_FW_VERSION, frames[0].payload) == 0x00010000
+
+
+def test_mock_rp2040_device_adr001_defaults_and_seq_dedup():
+    dev = MockRP2040Device()
+    freq_resp = dev.handle_frame(build_read_reg(seq=10, reg=RegAddr.DITHER_FREQ_HZ))
+    assert decode_register_value(RegAddr.DITHER_FREQ_HZ, freq_resp.payload) == pytest.approx(
+        (17.0, 42.0, 45.0), rel=1e-6
+    )
+
+    # SEQ deduplication: consecutive identical (seq, msg_type, reg_or_cmd) replays cached reply
+    first = dev.handle_frame(build_exec_cmd(seq=20, cmd=CmdId.ARM_RELAYS))
+    assert first.msg_type is MsgType.CMD_ACK
+    dev.arm_request = False  # if re-executed, ARM_RELAYS would return ERROR_NACK
+    replayed = dev.handle_frame(build_exec_cmd(seq=20, cmd=CmdId.ARM_RELAYS))
+    assert replayed == first

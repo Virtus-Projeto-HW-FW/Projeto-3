@@ -104,6 +104,10 @@ class SupervisorDaemon:
         try:
             raw_state = self.client.read_register(protocol_defs.RegAddr.SYS_STATE)
             self.last_rp2040_state = protocol_defs.SysState(int(raw_state))
+            if not self.link_healthy:
+                logger.info("Link UART com RP2040 estabelecido (estado=%s)", self.last_rp2040_state.name)
+            else:
+                logger.debug("RP2040 online: estado=%s", self.last_rp2040_state.name)
             self.link_healthy = True
             return True
         except (UartClientError, ValueError) as exc:
@@ -133,7 +137,7 @@ class SupervisorDaemon:
         self,
         *,
         max_ticks: int | None = None,
-        poll_interval: float = 0.2,
+        poll_interval: float = 0.1,
     ) -> None:
         """Executa o loop principal de heartbeat (10 Hz) e supervisão UART."""
         self.start()
@@ -175,8 +179,8 @@ def build_arg_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--poll-interval",
         type=float,
-        default=0.2,
-        help="Intervalo de polling UART em segundos (padrão: 0.2)",
+        default=0.1,
+        help="Intervalo de keep-alive/polling UART em segundos (padrão: 0.1)",
     )
     parser.add_argument(
         "--max-ticks",

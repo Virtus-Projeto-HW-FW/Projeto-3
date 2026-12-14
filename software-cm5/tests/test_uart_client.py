@@ -123,3 +123,9 @@ def test_uart_client_retries_and_reconnects_on_serial_error_and_timeout():
             assert attempts["n"] == 2
         finally:
             client.close()
+
+
+def test_uart_client_adr001_defaults():
+    client = UartClient()
+    assert client.timeout == pytest.approx(0.05)
+    assert client.retries == 3

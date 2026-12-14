@@ -58,6 +58,8 @@ class MockRP2040Device:
         self.mcu_arm = False
         self.state = protocol_defs.SysState.IDLE_SAFE
         self.fault_flags = 0
+        self._last_req_key: tuple[int, int, int, bytes] | None = None
+        self._last_reply: ProtocolFrame | None = None
 
         self.registers: dict[protocol_defs.RegAddr, RegisterValue] = {
             protocol_defs.RegAddr.SYS_FW_VERSION: 0x00010000,
@@ -77,9 +79,9 @@ class MockRP2040Device:
             protocol_defs.RegAddr.CH_LIMIT_MIN_V: (-5.0, -5.0, -5.0),
             protocol_defs.RegAddr.CH_LIMIT_MAX_V: (5.0, 5.0, 5.0),
             protocol_defs.RegAddr.DITHER_EN: (0, 0, 0),
-            protocol_defs.RegAddr.DITHER_FREQ_HZ: (17.0, 23.0, 29.0),
+            protocol_defs.RegAddr.DITHER_FREQ_HZ: (17.0, 42.0, 45.0),
             protocol_defs.RegAddr.DITHER_AMP_V: (0.02, 0.02, 0.02),
-            protocol_defs.RegAddr.DITHER_PHASE_DEG: (-5.77, -7.80, -9.80),
+            protocol_defs.RegAddr.DITHER_PHASE_DEG: (-5.77, -14.0, -15.0),
             protocol_defs.RegAddr.DEMOD_ERR_1F: (0.0, 0.0, 0.0),
             protocol_defs.RegAddr.DEMOD_ERR_2F: (0.0, 0.0, 0.0),
             protocol_defs.RegAddr.CTRL_KP: (0.5, 0.5, 0.5),
@@ -102,16 +104,25 @@ class MockRP2040Device:
         self.registers[protocol_defs.RegAddr.SYS_GPIO_STATUS] = gpio_status
 
     def handle_frame(self, frame: ProtocolFrame) -> ProtocolFrame:
-        """Processa um quadro recebido da CM5 e devolve a resposta adequada."""
+        """Processa um quadro recebido da CM5 com deduplicação por SEQ."""
+        req_key = (int(frame.msg_type), frame.seq, frame.reg_or_cmd, frame.payload)
+        if req_key == self._last_req_key and self._last_reply is not None:
+            return self._last_reply
+
         self._sync_dynamic_registers()
 
         if frame.msg_type == protocol_defs.MsgType.READ_REG:
-            return self._handle_read_reg(frame)
-        if frame.msg_type == protocol_defs.MsgType.WRITE_REG:
-            return self._handle_write_reg(frame)
-        if frame.msg_type == protocol_defs.MsgType.EXEC_CMD:
-            return self._handle_exec_cmd(frame)
-        return self._nack(frame.seq, frame.reg_or_cmd, code=0x01)
+            reply = self._handle_read_reg(frame)
+        elif frame.msg_type == protocol_defs.MsgType.WRITE_REG:
+            reply = self._handle_write_reg(frame)
+        elif frame.msg_type == protocol_defs.MsgType.EXEC_CMD:
+            reply = self._handle_exec_cmd(frame)
+        else:
+            reply = self._nack(frame.seq, frame.reg_or_cmd, code=0x01)
+
+        self._last_req_key = req_key
+        self._last_reply = reply
+        return reply
 
     def _handle_read_reg(self, frame: ProtocolFrame) -> ProtocolFrame:
         try:
