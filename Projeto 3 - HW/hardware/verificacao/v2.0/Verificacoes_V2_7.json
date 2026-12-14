@@ -1,0 +1,214 @@
+{
+  "SHA256_PcbDoc": "f09a7dfe4039a0f76fad544eeaec6d329825537e11abb9d478cadf45061da654",
+  "Placa": "CM5_RP2040_MZM_12V.PcbDoc",
+  "Verificador": "KiCad 10.0.8 e leitura independente do PcbDoc",
+  "Altium_executado": false,
+  "Altium_pendente": [
+    "Repour All",
+    "DRC Online",
+    "DRC Batch",
+    "ERC",
+    "Gerber",
+    "NC Drill",
+    "Pick and Place"
+  ],
+  "Cobre": {
+    "sha": "f09a7dfe4039a0f76fad544eeaec6d329825537e11abb9d478cadf45061da654",
+    "streams": {
+      "Tracks6": [
+        8230,
+        0,
+        0
+      ],
+      "Texts6": [
+        636,
+        0,
+        0
+      ],
+      "Fills6": [
+        6,
+        0,
+        0
+      ],
+      "Pads6": [
+        1117,
+        0,
+        0
+      ],
+      "Vias6": [
+        908,
+        0,
+        0
+      ],
+      "Arcs6": [
+        0,
+        0,
+        0
+      ],
+      "Regions6": [
+        66,
+        0,
+        0
+      ],
+      "ShapeBasedRegions6": [
+        66,
+        0,
+        0
+      ],
+      "ComponentBodies6": [
+        278,
+        0,
+        0
+      ],
+      "ShapeBasedComponentBodies6": [
+        278,
+        0,
+        0
+      ],
+      "Polygons6": [
+        3,
+        0,
+        0
+      ]
+    },
+    "archive": {
+      "Tracks6": 0,
+      "Texts6": 0
+    },
+    "marks": [
+      [
+        33,
+        "CM5 / RP2040 / MZM-IQ - 12 VCC - V2.7",
+        13
+      ],
+      [
+        34,
+        "CM5 / RP2040 / MZM-IQ - 12 VCC - V2.7",
+        288
+      ]
+    ],
+    "rules": 62,
+    "rules_active": 60,
+    "expressions": 124,
+    "widths": {
+      "USB_HS_Signals": [
+        45,
+        0
+      ],
+      "Tronco_5V_CM5": [
+        15,
+        0
+      ],
+      "Entrada_12V": [
+        20,
+        0
+      ],
+      "Medidas_Buck": [
+        7,
+        0
+      ],
+      "Distribuicao_analogica": [
+        844,
+        0
+      ],
+      "VIN_P_e_saida_do_buck": [
+        91,
+        0
+      ],
+      "Escape_SMD": [
+        44,
+        0
+      ],
+      "Distribuicao_5V": [
+        341,
+        0
+      ],
+      "Retornos_e_potencia_local": [
+        1218,
+        0
+      ],
+      "Sinais": [
+        4472,
+        0
+      ]
+    },
+    "branch": "Distribuicao_5V",
+    "min_L3": {
+      "U400": 8.215399266348772,
+      "U500": 8.33880222,
+      "U600": 8.24700612387566
+    },
+    "DAC_PHI": 7.0649409629285875,
+    "gaps": {
+      "2": 0.17442354236982122,
+      "3": 0.17442354236982122
+    },
+    "banks": [
+      4,
+      4,
+      4
+    ],
+    "via_count": 908,
+    "tracks": 7097,
+    "widths_power": {
+      "EXT_P12": [
+        1.5
+      ],
+      "P12_FUSED": [
+        1.5
+      ],
+      "VIN_P": [
+        1.2,
+        1.5
+      ],
+      "BUCK_5V": [
+        1.2
+      ],
+      "INT_P15": [
+        0.5
+      ],
+      "INT_N15": [
+        0.5
+      ],
+      "VIN_N": [
+        0.5
+      ],
+      "+11VA": [
+        0.5
+      ],
+      "-11VA": [
+        0.5
+      ]
+    }
+  },
+  "Montagem": {
+    "minimum_edge": 1.5999990400000002,
+    "deviations": [],
+    "critical": 40,
+    "silk_mask": 0.19741,
+    "silk_graph": 0.16763,
+    "silk_text": 0.41202
+  },
+  "Fabricacao": {
+    "center_copper": 40,
+    "center_mask": 44,
+    "drill_copper": 52,
+    "drill_mask": 55,
+    "vippo": 60,
+    "pol": 0.27,
+    "frames": [
+      [
+        51.68,
+        0.245,
+        0.35975
+      ],
+      [
+        94.86,
+        0.245,
+        1.925
+      ]
+    ],
+    "webs": 249,
+    "min_cu": 0.15
+  }
+}

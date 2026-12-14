@@ -1,0 +1,36 @@
+* CM5 V2.0: modelos funcionais explicitamente simplificados.
+* Nao sao modelos de fabricante. Nao representam firmware, contatos mecanicos,
+* rebote, indutancia de bobina, atraso de propagacao ou ruidos de comparadores.
+.model CONTATO SW(Ron=0.1 Roff=1e12 Vt=1.65 Vh=0.02)
+.model CHAVE_LOGICA SW(Ron=0.01 Roff=1e12 Vt=0.5 Vh=0)
+.subckt CMP_OC P M OUT G
+* Saida coletor aberto (LM339): conduz quando V(P)<V(M).
+BCTL C G V={if(V(P,M)<0,1,0)}
+SOUT OUT G C G CMP_SW
+.model CMP_SW SW(Ron=20 Roff=1e12 Vt=0.5 Vh=0)
+.ends CMP_OC
+* Monoestavel funcional (CD74HCT123) com transicoes suaves para estabilidade numerica.
+.subckt MONO_FUNC HB CLR Q G PARAMS: RX=330k CX=3.3u
+* Memoria com constante RX*CX e limiar exp(-0.45): tW = 0.45*RX*CX.
+* V2.0: RX = 330 kohm (R1000/R1001) e CX = 3,3 uF (C1000/C1001) -> tW nominal = 0,49 s.
+* Detector RC de borda de ~100 us; recarga rapida. Nao e modelo de fabricante.
+RDELAY HB HD 1k
+CDELAY HD G 100n
+BCHARGE G MEM I={max(1-V(MEM,G),0)*0.1*(1+tanh((V(HB,G)-2)/0.01))*(1-tanh((V(HD,G)-2)/0.01))/4}
+RDECAY MEM G {RX}
+CMEM MEM G {CX}
+BCLR MEM G I={V(MEM,G)*0.1*(1-tanh((V(CLR,G)-2)/0.01))/2}
+BQ Q G V={5*(1+tanh((V(CLR,G)-2)/0.01))*(1+tanh((V(MEM,G)-exp(-0.45))/0.0001))/4}
+.ends MONO_FUNC
+* Trava de falha funcional (SN74LVC1G74 com D=1 e PRE_N=1).
+.subckt LATCH_FUNC CLK CLRN Q G
+* Q vai a 1 na borda de subida de CLK (MCU_ARM) se CLRN (FAULT_N) estiver alto.
+* CLRN baixo zera Q imediatamente e mantem Q em 0. Nao e modelo de fabricante.
+RDLY CLK CD 1k
+CDLY CD G 100n
+BSET G MEM I={max(1-V(MEM,G),0)*0.1*(1+tanh((V(CLK,G)-1.65)/0.01))*(1-tanh((V(CD,G)-1.65)/0.01))*(1+tanh((V(CLRN,G)-1.65)/0.01))/8}
+BRST MEM G I={V(MEM,G)*1*(1-tanh((V(CLRN,G)-1.65)/0.01))/2}
+CMEM MEM G 1u
+RLEAK MEM G 1e12
+BQ Q G V={3.3*(1+tanh((V(MEM,G)-0.5)/0.01))/2}
+.ends LATCH_FUNC

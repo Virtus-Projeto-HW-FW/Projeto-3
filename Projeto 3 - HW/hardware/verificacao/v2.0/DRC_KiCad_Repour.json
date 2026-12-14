@@ -1,0 +1,4741 @@
+{
+  "$schema": "https://schemas.kicad.org/drc.v1.json",
+  "coordinate_units": "mm",
+  "date": "2026-12-13T06:59:54",
+  "ignored_checks": [
+    {
+      "description": "Footprint has no courtyard defined",
+      "key": "missing_courtyard"
+    },
+    {
+      "description": "Track endpoint not centered on via",
+      "key": "track_not_centered_on_via"
+    },
+    {
+      "description": "Tuning profile track geometries",
+      "key": "tuning_profile_track_geometries"
+    },
+    {
+      "description": "Footprint doesn't match symbol's footprint filters",
+      "key": "footprint_filters_mismatch"
+    },
+    {
+      "description": "PTH inside courtyard",
+      "key": "pth_inside_courtyard"
+    },
+    {
+      "description": "NPTH inside courtyard",
+      "key": "npth_inside_courtyard"
+    },
+    {
+      "description": "Footprint component type doesn't match footprint pads",
+      "key": "footprint_type_mismatch"
+    }
+  ],
+  "included_severities": [
+    "error",
+    "warning",
+    "exclusion"
+  ],
+  "kicad_version": "10.0.8",
+  "schematic_parity": [],
+  "source": "CM5_RP2040_MZM_12V.kicad_pcb",
+  "unconnected_items": [],
+  "violations": [
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "NPTH pad of H3",
+          "pos": {
+            "x": 85.0011,
+            "y": 151.0036
+          },
+          "uuid": "4f1c31a5-b7ce-43fd-8ce1-283c6894adef"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "Pad 9 [GND] of U200 on Top Layer",
+          "pos": {
+            "x": 184.16597,
+            "y": 72.54277
+          },
+          "uuid": "0dbc7bc9-20d4-4bb1-b360-8b3f1d33b7b3"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "Pad 1 [TIA_OUT] of TP500 on Top Layer",
+          "pos": {
+            "x": 131.8011,
+            "y": 124.2036
+          },
+          "uuid": "105c2e1c-6383-4cbd-abf5-7eef8d5c9b13"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "NPTH pad of H5",
+          "pos": {
+            "x": 98.3011,
+            "y": 63.5036
+          },
+          "uuid": "b7e2cdba-0418-4f85-8517-cc3aff7f0c0e"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "NPTH pad of H4",
+          "pos": {
+            "x": 212.0011,
+            "y": 151.0036
+          },
+          "uuid": "1b508aab-4ac1-4d5b-81a0-66d3e6155807"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "Pad 1 [VMID_DAC] of TP601 on Top Layer",
+          "pos": {
+            "x": 145.6011,
+            "y": 124.2036
+          },
+          "uuid": "9e4744df-d645-4116-9c02-7f52f8d780ba"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "Pad 1 [CM5_ACT_N] of TP100 on Top Layer",
+          "pos": {
+            "x": 140.6011,
+            "y": 74.2036
+          },
+          "uuid": "eb1536cc-7da5-4bab-b9cd-f273d36a8684"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 1 [CM5_PMIC_EN] of JP101",
+          "pos": {
+            "x": 84.90217,
+            "y": 112.0036
+          },
+          "uuid": "b0131d78-52ab-4b4b-9e54-a8ae7e762df0"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 2 [GND] of JP101",
+          "pos": {
+            "x": 84.90217,
+            "y": 109.4636
+          },
+          "uuid": "ad9ba9dd-2742-4670-8c22-bf23073e1ab1"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "NPTH pad of J102",
+          "pos": {
+            "x": 147.3911,
+            "y": 61.1336
+          },
+          "uuid": "29094582-65e9-4bd5-8f5f-20f63b5437db"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "NPTH pad of J102",
+          "pos": {
+            "x": 141.6111,
+            "y": 61.1336
+          },
+          "uuid": "36d843f4-d22e-4ef6-acbc-77eb1d5b0cfa"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad S1 [GND] of J102",
+          "pos": {
+            "x": 148.8211,
+            "y": 61.6336
+          },
+          "uuid": "071165ab-d46e-43e0-9d4b-d3578953d508"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad S1 [GND] of J102",
+          "pos": {
+            "x": 148.8211,
+            "y": 57.4536
+          },
+          "uuid": "b567a348-13c4-4689-8389-5c29b1e2c5c7"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad S1 [GND] of J102",
+          "pos": {
+            "x": 140.1811,
+            "y": 61.6336
+          },
+          "uuid": "77ed3340-6abc-42e2-be89-779731b2e73c"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad S1 [GND] of J102",
+          "pos": {
+            "x": 140.1811,
+            "y": 57.4536
+          },
+          "uuid": "e66aaf2a-96fc-4e89-9ab1-3d6776d3bfe7"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "Pad 1 [GND] of TP201 on Top Layer",
+          "pos": {
+            "x": 145.6011,
+            "y": 128.4036
+          },
+          "uuid": "a2ecc88a-d737-4582-9ff7-411ab7b33d3e"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "NPTH pad of H1",
+          "pos": {
+            "x": 85.0011,
+            "y": 59.0036
+          },
+          "uuid": "8c63f701-1d48-455b-9aa3-f75c74fb77a6"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "NPTH pad of H6",
+          "pos": {
+            "x": 131.3011,
+            "y": 63.5036
+          },
+          "uuid": "ff8a3f30-8506-4498-8243-98687cbd6a56"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "Pad 1 [BIAS_OUT_I] of TP701 on Top Layer",
+          "pos": {
+            "x": 200.5511,
+            "y": 120.1536
+          },
+          "uuid": "a3aebf76-073c-4afd-b9af-8a130e36c599"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "NPTH pad of H7",
+          "pos": {
+            "x": 98.3011,
+            "y": 111.5036
+          },
+          "uuid": "d8a7dff5-c637-4049-ad53-4fd8b54b3314"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 1 [MCU_UART_TX] of U300",
+          "pos": {
+            "x": 156.0111,
+            "y": 58.8736
+          },
+          "uuid": "e9f79f07-9e0f-493b-a740-e0be7d38c8f7"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 2 [MCU_UART_RX] of U300",
+          "pos": {
+            "x": 156.0111,
+            "y": 61.4136
+          },
+          "uuid": "d60dff87-964f-4693-b155-14c74c1c1f5f"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 3 [GND] of U300",
+          "pos": {
+            "x": 156.0111,
+            "y": 63.9536
+          },
+          "uuid": "28b3b47a-5917-42b6-93bd-dcdbef659216"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 4 [ADC_RESET_HOST] of U300",
+          "pos": {
+            "x": 156.0111,
+            "y": 66.4936
+          },
+          "uuid": "87b9d7c7-66b4-41c7-bd73-f257c13305c5"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 5 [ADC_SYNC_HOST] of U300",
+          "pos": {
+            "x": 156.0111,
+            "y": 69.0336
+          },
+          "uuid": "61d16647-31fd-4466-a858-5a7764be2c12"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 6 [MCU_ARM] of U300",
+          "pos": {
+            "x": 156.0111,
+            "y": 71.5736
+          },
+          "uuid": "4467eb71-f4d5-4f11-9890-1877d359f9b2"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 7 [MCU_HEARTBEAT] of U300",
+          "pos": {
+            "x": 156.0111,
+            "y": 74.1136
+          },
+          "uuid": "7b023967-886c-4d2c-a4d5-9645bfee8361"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 8 [GND] of U300",
+          "pos": {
+            "x": 156.0111,
+            "y": 76.6536
+          },
+          "uuid": "f34df170-7c1a-43fc-af37-5ecdbc66a41a"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 9 [FAULT_N] of U300",
+          "pos": {
+            "x": 156.0111,
+            "y": 79.1936
+          },
+          "uuid": "3ef22a29-31a6-4fb6-8c13-9c0a71f7fa2c"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 10 [ARM_REQUEST] of U300",
+          "pos": {
+            "x": 156.0111,
+            "y": 81.7336
+          },
+          "uuid": "0cb6ff1b-4ded-49f1-b3e0-e3906e33973b"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 11 [<no net>] of U300",
+          "pos": {
+            "x": 156.0111,
+            "y": 84.2736
+          },
+          "uuid": "973562e3-25c9-49ed-b24f-d72dd4c359c8"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 12 [<no net>] of U300",
+          "pos": {
+            "x": 156.0111,
+            "y": 86.8136
+          },
+          "uuid": "a40fafc7-450c-4b36-8eda-800d98664ad5"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 13 [GND] of U300",
+          "pos": {
+            "x": 156.0111,
+            "y": 89.3536
+          },
+          "uuid": "92e8bbdf-4c9e-489c-a695-4d38f97918a7"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 14 [DAC_CLK_HOST] of U300",
+          "pos": {
+            "x": 156.0111,
+            "y": 91.8936
+          },
+          "uuid": "1c45bb3e-cd12-45a4-90e0-0eacfdeee69e"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 15 [DAC_TX_HOST] of U300",
+          "pos": {
+            "x": 156.0111,
+            "y": 94.4336
+          },
+          "uuid": "ac206062-8051-4e70-97e4-9c60bbb5ce09"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 16 [DAC_MISO] of U300",
+          "pos": {
+            "x": 156.0111,
+            "y": 96.9736
+          },
+          "uuid": "2ff9395c-aa5f-4397-8214-5da95c4f294f"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 17 [DAC_CS_HOST] of U300",
+          "pos": {
+            "x": 156.0111,
+            "y": 99.5136
+          },
+          "uuid": "7de77684-c1b2-448d-8dba-948e446421f2"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 18 [GND] of U300",
+          "pos": {
+            "x": 156.0111,
+            "y": 102.0536
+          },
+          "uuid": "e9116b62-4bdf-4919-9576-23296d80ca9e"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 19 [RELAYS_CLOSED_N] of U300",
+          "pos": {
+            "x": 156.0111,
+            "y": 104.5936
+          },
+          "uuid": "8855ad05-8a56-4d0c-982e-4a753ecc6670"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 20 [<no net>] of U300",
+          "pos": {
+            "x": 156.0111,
+            "y": 107.1336
+          },
+          "uuid": "fddc42a1-f025-42bd-98a9-fda2d96b084d"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 21 [SPI_MISO] of U300",
+          "pos": {
+            "x": 173.7911,
+            "y": 107.1336
+          },
+          "uuid": "f3766ec8-6dcd-4f68-8b53-eabf21d8fc53"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 22 [ADC_CS_HOST] of U300",
+          "pos": {
+            "x": 173.7911,
+            "y": 104.5936
+          },
+          "uuid": "586ef059-707f-4f96-999c-524d7ba7cfea"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 23 [GND] of U300",
+          "pos": {
+            "x": 173.7911,
+            "y": 102.0536
+          },
+          "uuid": "98429c3e-6b46-4c1f-9566-fad3e9d2f148"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 24 [SPI_SCLK_RAW] of U300",
+          "pos": {
+            "x": 173.7911,
+            "y": 99.5136
+          },
+          "uuid": "4774d387-319f-4bfe-a634-0156ec06d577"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 25 [SPI_MOSI_RAW] of U300",
+          "pos": {
+            "x": 173.7911,
+            "y": 96.9736
+          },
+          "uuid": "fd559673-4e0a-4fbe-882c-28428178d3c5"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 26 [<no net>] of U300",
+          "pos": {
+            "x": 173.7911,
+            "y": 94.4336
+          },
+          "uuid": "c0708b25-8bae-4a86-b7f4-228f0abf165c"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 27 [DAC_LDAC_HOST] of U300",
+          "pos": {
+            "x": 173.7911,
+            "y": 91.8936
+          },
+          "uuid": "f40e920f-21e7-4694-a0f1-e9a84fc59495"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 28 [GND] of U300",
+          "pos": {
+            "x": 173.7911,
+            "y": 89.3536
+          },
+          "uuid": "abcb7e4c-17f1-4f6d-b63d-7d4b6d38a1ca"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 29 [ADC_DRDY_N] of U300",
+          "pos": {
+            "x": 173.7911,
+            "y": 86.8136
+          },
+          "uuid": "518592aa-33aa-4c55-88eb-1be9efad7802"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 30 [MCU_RUN] of U300",
+          "pos": {
+            "x": 173.7911,
+            "y": 84.2736
+          },
+          "uuid": "d083c6be-e8b3-4836-9877-6cfc3565004b"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 31 [<no net>] of U300",
+          "pos": {
+            "x": 173.7911,
+            "y": 81.7336
+          },
+          "uuid": "3b875b91-d5c5-4efd-8493-6cbbe9caebd4"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 32 [<no net>] of U300",
+          "pos": {
+            "x": 173.7911,
+            "y": 79.1936
+          },
+          "uuid": "62c5f149-a53a-4c72-be08-bb56dcd84b64"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 33 [GND] of U300",
+          "pos": {
+            "x": 173.7911,
+            "y": 76.6536
+          },
+          "uuid": "ab3e09d3-7085-41b2-93d9-48e094520d6f"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 34 [<no net>] of U300",
+          "pos": {
+            "x": 173.7911,
+            "y": 74.1136
+          },
+          "uuid": "adef8398-1f1e-41d8-b76b-1bf34d4c7b8e"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 35 [<no net>] of U300",
+          "pos": {
+            "x": 173.7911,
+            "y": 71.5736
+          },
+          "uuid": "da352009-3a8f-4824-9b94-7ef2dbdd4e00"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 36 [MCU_3V3] of U300",
+          "pos": {
+            "x": 173.7911,
+            "y": 69.0336
+          },
+          "uuid": "64497bd5-1dc1-4db6-a731-ae44b9828386"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 37 [<no net>] of U300",
+          "pos": {
+            "x": 173.7911,
+            "y": 66.4936
+          },
+          "uuid": "c1515bd5-8e4e-4f76-862a-1f6dc7bd1915"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 38 [GND] of U300",
+          "pos": {
+            "x": 173.7911,
+            "y": 63.9536
+          },
+          "uuid": "423d02c5-c09e-4b53-ab2f-89a54ea453f4"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 39 [PICO_VSYS] of U300",
+          "pos": {
+            "x": 173.7911,
+            "y": 61.4136
+          },
+          "uuid": "b3c1e832-0539-4b79-99fb-7358d92d36cc"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 40 [<no net>] of U300",
+          "pos": {
+            "x": 173.7911,
+            "y": 58.8736
+          },
+          "uuid": "9825c85c-0161-4f14-a440-fc121a32dabf"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "NPTH pad of H2",
+          "pos": {
+            "x": 212.0011,
+            "y": 59.0036
+          },
+          "uuid": "a0d1a39a-100c-4c31-acc8-afd878b6d8c7"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 1 [PD_RAW] of J500",
+          "pos": {
+            "x": 136.0011,
+            "y": 145.8036
+          },
+          "uuid": "b181ed3c-1e8d-4af5-9771-d1fb70cf95b7"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 2 [GND] of J500",
+          "pos": {
+            "x": 133.4611,
+            "y": 143.2636
+          },
+          "uuid": "f354a09c-10e2-4779-b006-49557155ba33"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 2 [GND] of J500",
+          "pos": {
+            "x": 133.4611,
+            "y": 148.3436
+          },
+          "uuid": "ce8a9d6f-a0eb-4dc7-86d0-9358fd5cff36"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 2 [GND] of J500",
+          "pos": {
+            "x": 138.5411,
+            "y": 143.2636
+          },
+          "uuid": "8e3ac3e0-b858-4f41-9970-bbde3c958b4c"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 2 [GND] of J500",
+          "pos": {
+            "x": 138.5411,
+            "y": 148.3436
+          },
+          "uuid": "fa909c16-53d0-4fda-ac08-96e2fd1104a2"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "Pad 1 [RELAY_EN] of TP1000 on Top Layer",
+          "pos": {
+            "x": 136.4011,
+            "y": 128.43381
+          },
+          "uuid": "72d6b7d8-6c5b-4b34-a0a3-cb34903208ba"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "Pad 1 [FAULT_N] of TP1100 on Top Layer",
+          "pos": {
+            "x": 131.8011,
+            "y": 129.3036
+          },
+          "uuid": "423ffd77-aad6-494d-9397-3df2b3e41475"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 1 [SWCLK_PICO] of J301",
+          "pos": {
+            "x": 163.30223,
+            "y": 110.8418
+          },
+          "uuid": "59a59a86-2886-4953-94dc-af6a8bbef508"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 2 [GND] of J301",
+          "pos": {
+            "x": 165.84223,
+            "y": 110.8418
+          },
+          "uuid": "6e3e9cd6-3449-4945-b8e6-8da618001c2f"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 3 [SWDIO_PICO] of J301",
+          "pos": {
+            "x": 168.38223,
+            "y": 110.8418
+          },
+          "uuid": "1bbb8913-0831-46be-9291-bbc9fb754f6b"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 1 [BIAS_OUT_Q] of J800",
+          "pos": {
+            "x": 209.4011,
+            "y": 129.1036
+          },
+          "uuid": "849c2a92-2a11-46a7-831b-93bda7d3091e"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 2 [GND] of J800",
+          "pos": {
+            "x": 206.8611,
+            "y": 126.5636
+          },
+          "uuid": "131911cd-c5e1-49f5-8e20-24cc67a9e88e"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 2 [GND] of J800",
+          "pos": {
+            "x": 206.8611,
+            "y": 131.6436
+          },
+          "uuid": "8224d928-375c-4b8a-9850-fde4e063f512"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 2 [GND] of J800",
+          "pos": {
+            "x": 211.9411,
+            "y": 126.5636
+          },
+          "uuid": "a37febdf-cb76-48ac-af9e-b2892859763c"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 2 [GND] of J800",
+          "pos": {
+            "x": 211.9411,
+            "y": 131.6436
+          },
+          "uuid": "a2be156c-4a90-433f-9f63-580cd73706fa"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 1 [GND] of J104",
+          "pos": {
+            "x": 86.0011,
+            "y": 76.2736
+          },
+          "uuid": "fbe5cf02-dc2a-4366-ba11-2bc4e775c75e"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 2 [FAN_5V] of J104",
+          "pos": {
+            "x": 86.0011,
+            "y": 73.7736
+          },
+          "uuid": "f51a1ae2-022d-4569-b988-20d586f60916"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 3 [CM5_FAN_TACH] of J104",
+          "pos": {
+            "x": 86.0011,
+            "y": 71.2736
+          },
+          "uuid": "0be1ebfe-6404-4ea4-92b4-0a6e61e9cd91"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 4 [CM5_FAN_PWM] of J104",
+          "pos": {
+            "x": 86.0011,
+            "y": 68.7736
+          },
+          "uuid": "cc3ab4b6-ece7-4c4b-975d-6258e3159741"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "Pad 1 [GND] of TP202 on Top Layer",
+          "pos": {
+            "x": 161.0011,
+            "y": 145.0036
+          },
+          "uuid": "fe6cd056-78ae-4def-ab62-389dd6763ddf"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "Pad 1 [REF_ADC] of TP400 on Top Layer",
+          "pos": {
+            "x": 141.0011,
+            "y": 128.4036
+          },
+          "uuid": "b4037551-eef9-4492-818b-37039b579e54"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "Pad 1 [BIAS_OUT_Q] of TP801 on Top Layer",
+          "pos": {
+            "x": 201.9011,
+            "y": 131.1036
+          },
+          "uuid": "68b75e23-a5a3-430f-ba95-96f3ece2661b"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "Pad 1 [BIAS_F_Q] of TP800 on Top Layer",
+          "pos": {
+            "x": 201.9011,
+            "y": 127.06711
+          },
+          "uuid": "3bf4bc08-3501-43d7-aa54-f3e4de953816"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "Pad 1 [BIAS_F_I] of TP700 on Top Layer",
+          "pos": {
+            "x": 204.1511,
+            "y": 119.7536
+          },
+          "uuid": "2363639f-4398-42e3-a576-6b39193ac9d8"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 1 [BIAS_OUT_I] of J700",
+          "pos": {
+            "x": 209.4011,
+            "y": 116.8036
+          },
+          "uuid": "c63af4f1-8ed1-48e1-8e3e-29f9ad35323f"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 2 [GND] of J700",
+          "pos": {
+            "x": 206.8611,
+            "y": 114.2636
+          },
+          "uuid": "349eb674-af75-46b9-ac25-beb574ba2ca1"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 2 [GND] of J700",
+          "pos": {
+            "x": 206.8611,
+            "y": 119.3436
+          },
+          "uuid": "607aee0a-462b-488a-8602-8aba32f46376"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 2 [GND] of J700",
+          "pos": {
+            "x": 211.9411,
+            "y": 114.2636
+          },
+          "uuid": "e275ff29-887b-4ec7-a332-0fec8c4c847a"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 2 [GND] of J700",
+          "pos": {
+            "x": 211.9411,
+            "y": 119.3436
+          },
+          "uuid": "12a7eace-4927-4499-8d7a-441fdfadc6d8"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "Pad 1 [PHOTO_ADC] of TP501 on Top Layer",
+          "pos": {
+            "x": 136.4011,
+            "y": 124.2036
+          },
+          "uuid": "c14fed2a-9128-4331-8ce8-3d1ccbfbf38f"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 1 [CM5_BOOT_N] of JP100",
+          "pos": {
+            "x": 86.28711,
+            "y": 99.49747
+          },
+          "uuid": "2ae741c5-6a01-4ea8-b847-6691dd42fee9"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 2 [GND] of JP100",
+          "pos": {
+            "x": 86.28711,
+            "y": 96.95747
+          },
+          "uuid": "2d37cfb3-0068-4495-97b4-2a480536c4fb"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 1 [+5V_SYS] of SW1000",
+          "pos": {
+            "x": 169.0011,
+            "y": 129.65199
+          },
+          "uuid": "ff167068-70e4-429b-984e-a9a9facaf2e4"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 2 [COIL_5V] of SW1000",
+          "pos": {
+            "x": 167.0011,
+            "y": 129.65199
+          },
+          "uuid": "27bc7dac-c4f9-4be9-8211-cd6d03d66e69"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "Pad 1 [BIAS_F_PHI] of TP900 on Top Layer",
+          "pos": {
+            "x": 201.9011,
+            "y": 138.65633
+          },
+          "uuid": "b5eeaa0d-83b3-4b02-ab0d-0f25c6dd17e0"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 1 [GND] of J105",
+          "pos": {
+            "x": 86.2511,
+            "y": 121.00253
+          },
+          "uuid": "51f51a52-9eaa-4c7e-ae53-ad1be80b9c9c"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 2 [DBG_CM5_TX] of J105",
+          "pos": {
+            "x": 86.2511,
+            "y": 118.46253
+          },
+          "uuid": "0c742c23-752c-45b8-9c1f-5237d121219f"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 3 [DBG_CM5_RX] of J105",
+          "pos": {
+            "x": 86.2511,
+            "y": 115.92253
+          },
+          "uuid": "46a929c5-408f-4741-837e-c43df574fabf"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "NPTH pad of H8",
+          "pos": {
+            "x": 131.3011,
+            "y": 111.5036
+          },
+          "uuid": "7ebcbed8-f754-465a-b001-7e709545d47e"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 1 [BIAS_OUT_PHI] of J900",
+          "pos": {
+            "x": 209.4011,
+            "y": 141.5036
+          },
+          "uuid": "c5bb107c-d3d1-46af-b103-c6f8c6dbe0e3"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 2 [GND] of J900",
+          "pos": {
+            "x": 206.8611,
+            "y": 138.9636
+          },
+          "uuid": "807f5258-9775-410d-84b1-4e4431a901bf"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 2 [GND] of J900",
+          "pos": {
+            "x": 206.8611,
+            "y": 144.0436
+          },
+          "uuid": "d5594dd5-4fcb-4fc9-9d7f-132c018275b6"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 2 [GND] of J900",
+          "pos": {
+            "x": 211.9411,
+            "y": 138.9636
+          },
+          "uuid": "2b081149-fb44-4d29-9f2b-d1028ac60919"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 2 [GND] of J900",
+          "pos": {
+            "x": 211.9411,
+            "y": 144.0436
+          },
+          "uuid": "7be80b17-b406-4b86-a30f-eae62a1b3e97"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "Pad 1 [BIAS_OUT_PHI] of TP901 on Top Layer",
+          "pos": {
+            "x": 201.9011,
+            "y": 143.5036
+          },
+          "uuid": "0173c1e6-5968-480e-9231-3667d7fb651f"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "Pad 1 [DAC_SPARE] of TP600 on Top Layer",
+          "pos": {
+            "x": 141.0011,
+            "y": 124.2036
+          },
+          "uuid": "581446c4-14fd-4e0d-996e-cc4466a4a687"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 1 [FB_LOW] of JP500",
+          "pos": {
+            "x": 146.0011,
+            "y": 143.0036
+          },
+          "uuid": "47702be6-23e8-4c5b-b41f-5716717a2e2b"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 2 [TIA_OUT] of JP500",
+          "pos": {
+            "x": 148.5411,
+            "y": 143.0036
+          },
+          "uuid": "da4f5d19-552f-4853-9208-29cfd35c8388"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 3 [FB_NOM] of JP500",
+          "pos": {
+            "x": 146.0011,
+            "y": 145.5436
+          },
+          "uuid": "343d4825-bf26-4598-8753-aeeb37bfe809"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 4 [TIA_OUT] of JP500",
+          "pos": {
+            "x": 148.5411,
+            "y": 145.5436
+          },
+          "uuid": "8f0ee060-c12f-4570-ba83-d7d81f6616b1"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 5 [FB_HIGH] of JP500",
+          "pos": {
+            "x": 146.0011,
+            "y": 148.0836
+          },
+          "uuid": "6ae07d27-fe3a-44c7-86d4-f7374c826b78"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "PTH pad 6 [TIA_OUT] of JP500",
+          "pos": {
+            "x": 148.5411,
+            "y": 148.0836
+          },
+          "uuid": "164585d3-e9ce-4db6-a19f-8cdbdbacc3b4"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Padstack is questionable (negative solder paste margin is larger than pad; no solder paste mask will be generated)",
+      "items": [
+        {
+          "description": "Pad 17 [GND] of U600 on Bottom Layer",
+          "pos": {
+            "x": 163.8011,
+            "y": 77.65095
+          },
+          "uuid": "f98fbd8d-70e0-415b-9328-bd7405bffc9b"
+        }
+      ],
+      "severity": "warning",
+      "type": "padstack"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R211",
+          "pos": {
+            "x": 190.3626,
+            "y": 101.7932
+          },
+          "uuid": "01790b98-e341-4d33-80ce-5fab8c06ff6c"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'CM5_BERG100' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint J101",
+          "pos": {
+            "x": 131.8011,
+            "y": 90.0036
+          },
+          "uuid": "04708297-4511-41b9-8fbf-eaa3271a5092"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'AP64501_SO8EP' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint U200",
+          "pos": {
+            "x": 184.16597,
+            "y": 72.54277
+          },
+          "uuid": "0594e983-bd89-4546-9a09-f3d8426f5bb0"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C224",
+          "pos": {
+            "x": 194.7708,
+            "y": 88.4455
+          },
+          "uuid": "0642b531-9ff8-41da-a4e2-f5ab7a79b2ba"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C1210' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C206",
+          "pos": {
+            "x": 183.5171,
+            "y": 60.4827
+          },
+          "uuid": "0689606d-11fc-435b-8a02-22d00c176994"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R204",
+          "pos": {
+            "x": 188.39034,
+            "y": 67.35244
+          },
+          "uuid": "07a46821-97fc-48ff-a066-6488706d5d90"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'DO-214AC' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint D300",
+          "pos": {
+            "x": 157.7011,
+            "y": 111.6536
+          },
+          "uuid": "07c293a9-27e2-4dcb-9ca0-5422c06156b9"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C209",
+          "pos": {
+            "x": 188.55988,
+            "y": 76.98088
+          },
+          "uuid": "0818577b-8cdf-4926-b7f9-9147ec9c95f7"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C303",
+          "pos": {
+            "x": 149.59788,
+            "y": 102.0036
+          },
+          "uuid": "08d0b8b8-e692-48dc-997b-02aa957cf576"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C1210' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C207",
+          "pos": {
+            "x": 187.0686,
+            "y": 62.6528
+          },
+          "uuid": "09803a9d-03c1-4339-9b13-cba2d9f34fce"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C304",
+          "pos": {
+            "x": 149.6011,
+            "y": 93.68747
+          },
+          "uuid": "11ec3c9a-da87-4969-9e3f-a77e08ab9bbe"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C1210' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C211",
+          "pos": {
+            "x": 198.08012,
+            "y": 86.02203
+          },
+          "uuid": "141a649b-b681-439d-bf47-db831968e56f"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R212",
+          "pos": {
+            "x": 211.3712,
+            "y": 98.0021
+          },
+          "uuid": "147fe4c7-8b0b-414d-91b4-3d6bd05cf3f5"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C217",
+          "pos": {
+            "x": 193.1936,
+            "y": 104.7712
+          },
+          "uuid": "183f96ac-63d8-4bf5-b58d-2e553a22c3ba"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C202",
+          "pos": {
+            "x": 179.1461,
+            "y": 70.7096
+          },
+          "uuid": "19a62c38-bc2c-46de-95d1-55d048d865aa"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'G6K_2F_Y' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint K800",
+          "pos": {
+            "x": 192.7011,
+            "y": 129.10253
+          },
+          "uuid": "1eec16d1-72a8-4233-9bff-e9eca2f2803c"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C1210' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C300",
+          "pos": {
+            "x": 172.50109,
+            "y": 112.0036
+          },
+          "uuid": "23bdcf27-7f99-488a-ae54-2b6ae10ed2c0"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R1206' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R205",
+          "pos": {
+            "x": 183.3859,
+            "y": 76.2282
+          },
+          "uuid": "252d8639-2c10-4486-8f3d-e5788de67d86"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R308",
+          "pos": {
+            "x": 145.9892,
+            "y": 104.5536
+          },
+          "uuid": "279950ec-bcc6-41dd-a656-d0114e4d6f18"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R102",
+          "pos": {
+            "x": 143.69744,
+            "y": 79.6036
+          },
+          "uuid": "2e3d9c5e-c23e-42de-b070-1a3d2f061985"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R219",
+          "pos": {
+            "x": 118.07516,
+            "y": 130.0036
+          },
+          "uuid": "306204bd-e057-4d4b-860c-cd86af70009e"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R1011",
+          "pos": {
+            "x": 148.8011,
+            "y": 104.538
+          },
+          "uuid": "38935fda-7040-46b4-ba99-94132fd93514"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'HDR_1X02_P254' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint JP101",
+          "pos": {
+            "x": 84.90217,
+            "y": 112.0036
+          },
+          "uuid": "3ae836ea-0763-40c8-bf32-621f510e3a31"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C203",
+          "pos": {
+            "x": 182.06875,
+            "y": 68.96783
+          },
+          "uuid": "3ee15f86-edc2-4522-a30b-b1edead82f2d"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'USB_C_GCT_4105' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint J102",
+          "pos": {
+            "x": 144.5011,
+            "y": 58.5286
+          },
+          "uuid": "41aca6ec-5f63-47d5-acf4-c677596337c7"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'FP-C04-091-OT-MFG' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint U301",
+          "pos": {
+            "x": 145.0011,
+            "y": 93.00467
+          },
+          "uuid": "42da5e5a-5fa2-4483-aed5-f2b82b441fd4"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C208",
+          "pos": {
+            "x": 195.1953,
+            "y": 61.112
+          },
+          "uuid": "430636ad-3bd1-4d22-9dc1-3ac386ffc69c"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'SOT223_TAB2' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint U210",
+          "pos": {
+            "x": 182.1011,
+            "y": 102.46574
+          },
+          "uuid": "44662b85-e704-46cb-8baf-a2236b53c175"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'LED0603' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint D1003",
+          "pos": {
+            "x": 124.7011,
+            "y": 126.5536
+          },
+          "uuid": "4b063ff3-1f75-4785-a64d-8f7cbf6d2a63"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'PICO_TH40' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint U300",
+          "pos": {
+            "x": 164.9011,
+            "y": 83.0036
+          },
+          "uuid": "4be42df9-a366-4d30-9298-b061e3b93419"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'SOD-123' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint D200",
+          "pos": {
+            "x": 212.55,
+            "y": 73.9036
+          },
+          "uuid": "4c25eaaf-b5a8-44f3-97b9-c64808c5c5dc"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'FUSE_NANO2' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint F200",
+          "pos": {
+            "x": 209.1011,
+            "y": 69.0536
+          },
+          "uuid": "57627fef-3382-4a3c-86a5-5344394280be"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'FUSE_NANO2' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint F220",
+          "pos": {
+            "x": 182.78133,
+            "y": 85.2286
+          },
+          "uuid": "5ab3e905-e625-415b-97de-0072de7c229c"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'SOT26' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint U100",
+          "pos": {
+            "x": 144.5011,
+            "y": 73.01231
+          },
+          "uuid": "5f81dd86-9fed-4656-b4ed-648f5d009bcc"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'SW_TL3305A' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint SW100",
+          "pos": {
+            "x": 100.5011,
+            "y": 126.80253
+          },
+          "uuid": "61bf843c-6c5a-4f62-9889-9f665743b3eb"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'L0805' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint FB210",
+          "pos": {
+            "x": 213.8011,
+            "y": 93.4436
+          },
+          "uuid": "657152ca-66a6-4787-9db0-8c24de27eaf3"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'SMA_132134' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint J500",
+          "pos": {
+            "x": 136.0011,
+            "y": 145.8036
+          },
+          "uuid": "6a1ec704-030e-4404-b8a3-e09375f8dcae"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R1017",
+          "pos": {
+            "x": 124.7011,
+            "y": 130.0036
+          },
+          "uuid": "6a97aa1d-e8c7-4b50-a514-e32f536a90ef"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R0805' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint R214",
+          "pos": {
+            "x": 186.3375,
+            "y": 107.4286
+          },
+          "uuid": "6c9a7fd1-3c9c-4d83-8e3f-b72a3e92b6ac"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C301",
+          "pos": {
+            "x": 141.10317,
+            "y": 99.80968
+          },
+          "uuid": "6d632e33-a83b-44f7-a28a-150063d6907d"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C1210' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C215",
+          "pos": {
+            "x": 204.6408,
+            "y": 91.6259
+          },
+          "uuid": "6f56cf97-8e44-485f-beb4-aa483d6a85b4"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'G6K_2F_Y' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint K900",
+          "pos": {
+            "x": 192.7011,
+            "y": 141.50253
+          },
+          "uuid": "70660263-0b2e-481c-8254-e5522c5fc162"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C1210' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C200",
+          "pos": {
+            "x": 200.7511,
+            "y": 78.3036
+          },
+          "uuid": "745700df-9cce-4ad8-a23c-49b170fe6d16"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'FP-C04-091-OT-MFG' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint U213",
+          "pos": {
+            "x": 196.29882,
+            "y": 105.11922
+          },
+          "uuid": "761cd297-bb38-4fcf-9641-653f95c13eb2"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'HDR_1X03_P254' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint J301",
+          "pos": {
+            "x": 163.30223,
+            "y": 110.8418
+          },
+          "uuid": "79a621c9-da9f-444a-9c65-837239b6b39a"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C1210' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C220",
+          "pos": {
+            "x": 187.97609,
+            "y": 101.26685
+          },
+          "uuid": "7a9eb673-d919-498d-b747-50a5617691b9"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R217",
+          "pos": {
+            "x": 111.4011,
+            "y": 127.7536
+          },
+          "uuid": "7b31d249-476e-4ce7-bb3d-8c2d31cb47ad"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R200",
+          "pos": {
+            "x": 212.8511,
+            "y": 67.6036
+          },
+          "uuid": "7e1cd008-9129-4291-aa4c-4c5d945c65b2"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'SMA_132134' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint J800",
+          "pos": {
+            "x": 209.4011,
+            "y": 129.1036
+          },
+          "uuid": "80e0d2f8-c653-4582-9f0d-540f2d783035"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'DO-214AC' does not match copy in library 'V16_Diodos'",
+      "items": [
+        {
+          "description": "Footprint D210",
+          "pos": {
+            "x": 210.6363,
+            "y": 107.6471
+          },
+          "uuid": "8270e2fb-2433-4386-a814-128243b3eb76"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R203",
+          "pos": {
+            "x": 188.9062,
+            "y": 75.2892
+          },
+          "uuid": "82d3c0d6-e59e-4f3f-ad10-af82121376c4"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'JST_XH_4V' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint J104",
+          "pos": {
+            "x": 86.0011,
+            "y": 76.2736
+          },
+          "uuid": "85c8e6ac-7c78-40a2-a48c-c4c9e6075cb6"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'LED0603' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint D101",
+          "pos": {
+            "x": 127.8011,
+            "y": 124.3036
+          },
+          "uuid": "8a589719-1e49-45d8-b132-275ad16d6391"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R210",
+          "pos": {
+            "x": 188.5775,
+            "y": 108.4036
+          },
+          "uuid": "8c43cea6-8e83-4ffc-b51a-d376e395de44"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'LED0603' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint D213",
+          "pos": {
+            "x": 114.5011,
+            "y": 126.51362
+          },
+          "uuid": "8e45e887-cb7f-4523-aa2d-9e3a4839b295"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'DO-214AC' does not match copy in library 'V16_Diodos'",
+      "items": [
+        {
+          "description": "Footprint D211",
+          "pos": {
+            "x": 202.6881,
+            "y": 107.5136
+          },
+          "uuid": "963b1c95-d4b9-44f8-834b-797b2eb766d6"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'FUSE_NANO2' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint F201",
+          "pos": {
+            "x": 207.1108,
+            "y": 97.7607
+          },
+          "uuid": "969606c9-45d9-4d7e-bcca-67a6bcbd27bb"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'DO-214AA' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint D201",
+          "pos": {
+            "x": 201.907,
+            "y": 69.7036
+          },
+          "uuid": "9817e99b-3aa8-4a0e-b6a7-23973946f9f9"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C302",
+          "pos": {
+            "x": 149.6011,
+            "y": 98.20873
+          },
+          "uuid": "99a6ca5c-4d95-4ddf-b2b2-09ad49f06dc9"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C1206' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C213",
+          "pos": {
+            "x": 200.8408,
+            "y": 103.804
+          },
+          "uuid": "9d7dfe9f-4d14-4fe4-91d2-bc58406c8d83"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C1210' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C214",
+          "pos": {
+            "x": 209.96474,
+            "y": 85.0036
+          },
+          "uuid": "9f4c5401-5680-41e4-bc8e-853bdf8a686c"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C100",
+          "pos": {
+            "x": 147.5036,
+            "y": 71.8036
+          },
+          "uuid": "a3105538-9346-41f4-938f-cc6d3fe815bb"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C204",
+          "pos": {
+            "x": 185.19973,
+            "y": 68.66196
+          },
+          "uuid": "a43b34d7-ebe2-4213-baaf-3e669f29543d"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R0805' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint R215",
+          "pos": {
+            "x": 211.7411,
+            "y": 109.9036
+          },
+          "uuid": "a53e162a-580f-4d36-96ba-2a3c68d5c468"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'SW_TL3305A' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint SW300",
+          "pos": {
+            "x": 159.4011,
+            "y": 128.70253
+          },
+          "uuid": "a77b4a95-6114-4f8d-a129-1a2f3441e874"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'LED0603' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint D204",
+          "pos": {
+            "x": 109.2011,
+            "y": 124.3036
+          },
+          "uuid": "ab01dcd7-6938-4f6a-9863-72823b863c20"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'LED0603' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint D212",
+          "pos": {
+            "x": 112.7511,
+            "y": 124.3036
+          },
+          "uuid": "ab38014b-db8e-4b22-ba10-66f7504f75a9"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C1210' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C222",
+          "pos": {
+            "x": 203.3572,
+            "y": 87.876
+          },
+          "uuid": "ab8a2cf6-0989-41f8-953c-6b37449ea5c6"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'CM5_BERG100' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint J100",
+          "pos": {
+            "x": 97.8011,
+            "y": 90.0036
+          },
+          "uuid": "ad07ea54-ee7c-4b6d-ad77-b99f3581d6ec"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'VSSOP8_DCU' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint U303",
+          "pos": {
+            "x": 145.3354,
+            "y": 97.0036
+          },
+          "uuid": "ae939a1f-ad2e-406e-8b6f-caee38c89e67"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R100",
+          "pos": {
+            "x": 149.00644,
+            "y": 68.2536
+          },
+          "uuid": "b2496928-55d1-4308-be0b-bebbc64fb5ec"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'FP-C04-091-OT-MFG' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint U101",
+          "pos": {
+            "x": 147.91249,
+            "y": 77.6036
+          },
+          "uuid": "b2fdc1f8-6c25-4f75-a469-b77a5abda410"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R104",
+          "pos": {
+            "x": 127.8011,
+            "y": 127.7536
+          },
+          "uuid": "b41d944f-3167-4f6d-802e-8ef52bf9c0f1"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'SOIC8' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint U212",
+          "pos": {
+            "x": 209.85577,
+            "y": 89.11091
+          },
+          "uuid": "ba7268c8-0b23-4d78-9c0f-66781dbbb48c"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'SMA_132134' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint J700",
+          "pos": {
+            "x": 209.4011,
+            "y": 116.8036
+          },
+          "uuid": "bb9496ad-afeb-4fa0-9a01-82a32af55913"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'FP-C04-091-OT-MFG' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint U302",
+          "pos": {
+            "x": 145.0011,
+            "y": 101.00467
+          },
+          "uuid": "be5ba5b5-67c6-4519-986a-c75c06b1f810"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R218",
+          "pos": {
+            "x": 115.05726,
+            "y": 130.0036
+          },
+          "uuid": "c311c267-ad3e-40d3-97c9-ae4ec366af05"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C216",
+          "pos": {
+            "x": 207.76,
+            "y": 92.6133
+          },
+          "uuid": "c8ef148d-23ae-40cb-9a4a-61aebf4fe5a7"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C1210' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C201",
+          "pos": {
+            "x": 178.5551,
+            "y": 73.0516
+          },
+          "uuid": "cd27be89-9e8c-4402-99b1-ad0bd603a626"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'LED0603' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint D1002",
+          "pos": {
+            "x": 121.6011,
+            "y": 124.3036
+          },
+          "uuid": "cd904748-405a-4942-8c9b-2e20d914fd17"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R103",
+          "pos": {
+            "x": 146.7511,
+            "y": 81.4036
+          },
+          "uuid": "d2d813a9-1cf0-41cd-9a6e-d554bd2c0e81"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'HDR_1X02_P254' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint JP100",
+          "pos": {
+            "x": 86.28711,
+            "y": 99.49747
+          },
+          "uuid": "d43d0cae-f1e9-4199-a325-d9c582f18160"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'TMR3_SIP8_15V' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint U220",
+          "pos": {
+            "x": 181.13718,
+            "y": 93.15602
+          },
+          "uuid": "d440b4b8-c13a-4ce5-9c8f-b01c22fe81cc"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'JST_PH_2V' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint SW1000",
+          "pos": {
+            "x": 169.0011,
+            "y": 129.65199
+          },
+          "uuid": "d504cbe2-b5c5-4d59-917e-d552185926cf"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'G6K_2F_Y' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint K700",
+          "pos": {
+            "x": 192.7011,
+            "y": 117.22495
+          },
+          "uuid": "d7bb59a7-82a4-4ef1-b25b-2776d4e680b0"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'LED0603' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint D214",
+          "pos": {
+            "x": 118.0511,
+            "y": 124.3036
+          },
+          "uuid": "d8dc0ca2-be9f-4a64-8d71-16d7c1e471ad"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C218",
+          "pos": {
+            "x": 195.7129,
+            "y": 101.7897
+          },
+          "uuid": "d98faeb4-87ed-49e2-bd01-2ac9a5e59c64"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'JST_SH_4V' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint J103",
+          "pos": {
+            "x": 86.2511,
+            "y": 86.00253
+          },
+          "uuid": "da46a21b-71fd-491f-9ad8-577d1dbf4caa"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R201",
+          "pos": {
+            "x": 183.7511,
+            "y": 65.5417
+          },
+          "uuid": "db7c992f-414e-439d-90b7-a05bfa876ad1"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'HDR_1X03_P254' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint J105",
+          "pos": {
+            "x": 86.2511,
+            "y": 121.00253
+          },
+          "uuid": "dbb5dd52-b2e9-47b6-af37-8eddc3e51035"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C1210' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C210",
+          "pos": {
+            "x": 193.2611,
+            "y": 109.9736
+          },
+          "uuid": "df26b0d2-59eb-46b3-bf04-fa232c51e350"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'SMA_132134' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint J900",
+          "pos": {
+            "x": 209.4011,
+            "y": 141.5036
+          },
+          "uuid": "e0f4fc30-d7c1-4f7d-99a1-a296fa71ba74"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C223",
+          "pos": {
+            "x": 197.5233,
+            "y": 101.4639
+          },
+          "uuid": "e105dcbe-754b-4ad8-b140-18919220fb77"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'XAL7070' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint L200",
+          "pos": {
+            "x": 194.0011,
+            "y": 67.51394
+          },
+          "uuid": "e375475c-980a-47fc-825d-cf23d391e324"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C221",
+          "pos": {
+            "x": 185.0372,
+            "y": 88.436
+          },
+          "uuid": "e3c97825-ddb7-4edc-8b42-7177466a1944"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R202",
+          "pos": {
+            "x": 191.35472,
+            "y": 72.11381
+          },
+          "uuid": "e7274ad1-a6d9-4982-ad69-e2ee19d2a578"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R206",
+          "pos": {
+            "x": 109.2011,
+            "y": 127.7536
+          },
+          "uuid": "eb5d4ab8-0bab-4f0d-9d58-030690d8ff22"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'SOIC8' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint Q200",
+          "pos": {
+            "x": 206.2011,
+            "y": 76.70467
+          },
+          "uuid": "ec90e347-80e9-47e1-8a65-9cae77689c56"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R213",
+          "pos": {
+            "x": 202.8506,
+            "y": 96.114
+          },
+          "uuid": "eedfcfc6-8479-4acd-af7c-13e6c8c2e4ca"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C1210' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C212",
+          "pos": {
+            "x": 190.9614,
+            "y": 85.2436
+          },
+          "uuid": "f01d7685-b801-4c02-a227-1fc2cb1fe90e"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'HDR_2X03_P254' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint JP500",
+          "pos": {
+            "x": 146.0011,
+            "y": 143.0036
+          },
+          "uuid": "f02712a2-91e8-4c44-ac59-ad8ec9f89a84"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R0805' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint R216",
+          "pos": {
+            "x": 181.3095,
+            "y": 107.5193
+          },
+          "uuid": "f1bf9461-fef1-4c90-b21f-5aea1d85bcbe"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R1016",
+          "pos": {
+            "x": 121.6011,
+            "y": 127.7536
+          },
+          "uuid": "f30b0d05-419f-466d-8d1d-8744fe6c0979"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C1210' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C205",
+          "pos": {
+            "x": 179.8053,
+            "y": 62.6968
+          },
+          "uuid": "f7595639-f206-4e07-9aad-4207fc0205b0"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'SOT223_TAB2' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint U211",
+          "pos": {
+            "x": 209.11193,
+            "y": 102.66785
+          },
+          "uuid": "f7f031ce-79aa-4a36-a056-a600b69ad0f6"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R101",
+          "pos": {
+            "x": 140.2011,
+            "y": 70.0036
+          },
+          "uuid": "ffa15e87-e712-42d8-a31c-67c6fbfc979e"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint '5444262' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint J200",
+          "pos": {
+            "x": 204.7011,
+            "y": 63.0036
+          },
+          "uuid": "ffc889fa-270f-42b7-8b6a-7ebc3724dd96"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R306",
+          "pos": {
+            "x": 124.51951,
+            "y": 83.55611
+          },
+          "uuid": "006adf3c-f849-430e-ad53-0bbb21793690"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R1006",
+          "pos": {
+            "x": 173.6011,
+            "y": 144.8036
+          },
+          "uuid": "00b7d2a5-2b21-4706-b082-2064d9912fc5"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R305",
+          "pos": {
+            "x": 136.3511,
+            "y": 73.7036
+          },
+          "uuid": "06da4add-4c56-434b-845a-bef957cafa73"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R1206' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R705",
+          "pos": {
+            "x": 185.5011,
+            "y": 110.30326
+          },
+          "uuid": "070652b6-6226-45a8-b35c-fcb255378574"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C804",
+          "pos": {
+            "x": 199.07545,
+            "y": 119.49507
+          },
+          "uuid": "0793893b-d5c4-4363-9341-514f74b09e4f"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C602",
+          "pos": {
+            "x": 168.2011,
+            "y": 83.04907
+          },
+          "uuid": "08ee57ff-54bc-4c48-9b3b-49674b2924c6"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R1206' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R904",
+          "pos": {
+            "x": 190.7011,
+            "y": 140.8036
+          },
+          "uuid": "096390fe-f39e-48c0-a7b1-97607dc53771"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R1206' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R805",
+          "pos": {
+            "x": 190.7011,
+            "y": 129.3036
+          },
+          "uuid": "09ec9ca1-ad28-48c3-9044-ee24f14fd77e"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C803",
+          "pos": {
+            "x": 203.61726,
+            "y": 119.3036
+          },
+          "uuid": "0c3b0cd4-fb5f-4581-95ae-b1f6d372b7df"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'SOIC8' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint U900",
+          "pos": {
+            "x": 196.60549,
+            "y": 135.28355
+          },
+          "uuid": "0cabafde-a60e-48b6-b2ac-686aca5628e0"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R706",
+          "pos": {
+            "x": 208.1811,
+            "y": 115.7536
+          },
+          "uuid": "0d247b72-71b0-4322-a4b7-42bb22e2f78c"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'TSSOP14_PW' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint U305",
+          "pos": {
+            "x": 162.3011,
+            "y": 86.5136
+          },
+          "uuid": "0d8844c6-480d-4c73-8c0e-5c525b6573f6"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R803",
+          "pos": {
+            "x": 186.4011,
+            "y": 128.75966
+          },
+          "uuid": "0d8bda22-bb1d-42d3-a6b8-bd1abe683f83"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R1104",
+          "pos": {
+            "x": 164.2811,
+            "y": 148.72598
+          },
+          "uuid": "0db9518a-030c-4b15-b741-72b1a01be63b"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C305",
+          "pos": {
+            "x": 132.06062,
+            "y": 78.78272
+          },
+          "uuid": "0e86f9aa-a49a-4f8e-85bb-f0008084c46c"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C1112",
+          "pos": {
+            "x": 167.96601,
+            "y": 147.41592
+          },
+          "uuid": "0f3c8a50-5823-4aa6-bdbd-f5f5ca74a22d"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C507",
+          "pos": {
+            "x": 140.79719,
+            "y": 119.2536
+          },
+          "uuid": "0f78832e-5e72-449b-8616-58c9631f80c0"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C1206' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C900",
+          "pos": {
+            "x": 196.3011,
+            "y": 140.8036
+          },
+          "uuid": "115c1d9a-2f0f-478d-8054-84b8c54d2f04"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C1115",
+          "pos": {
+            "x": 153.9511,
+            "y": 120.5617
+          },
+          "uuid": "135c4308-27a9-45ec-affc-52e66f85fda8"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R1119",
+          "pos": {
+            "x": 175.7511,
+            "y": 110.6036
+          },
+          "uuid": "14f6e121-d0d2-488b-a939-bcc595df0662"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R1114",
+          "pos": {
+            "x": 151.8011,
+            "y": 110.09638
+          },
+          "uuid": "15e33e5c-9e86-42b6-be15-979649fa83d3"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R602",
+          "pos": {
+            "x": 158.6011,
+            "y": 75.1536
+          },
+          "uuid": "17222493-50d2-4b19-af93-d7d6985335c5"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R403",
+          "pos": {
+            "x": 132.7511,
+            "y": 68.0536
+          },
+          "uuid": "178827ff-f512-424f-8c21-85be89b60598"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R1103",
+          "pos": {
+            "x": 176.9011,
+            "y": 145.1536
+          },
+          "uuid": "1b9a5c1c-7a33-4fc0-a110-d9dfb8a128dc"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C1210' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C403",
+          "pos": {
+            "x": 119.14923,
+            "y": 83.24867
+          },
+          "uuid": "1d6c0b88-e6c3-4558-b514-b2d04ddc913a"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R1002",
+          "pos": {
+            "x": 161.7011,
+            "y": 109.23731
+          },
+          "uuid": "1eb79d99-1de4-48e3-b1fd-898daf03b9c1"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C1005",
+          "pos": {
+            "x": 170.62662,
+            "y": 120.2236
+          },
+          "uuid": "1ec7e65a-1564-4436-9e28-96df4e84d048"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C402",
+          "pos": {
+            "x": 116.3526,
+            "y": 79.91997
+          },
+          "uuid": "22fd4d32-77a3-4847-9920-749c184c40d3"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'SOIC14' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint U1102",
+          "pos": {
+            "x": 175.2015,
+            "y": 119.69783
+          },
+          "uuid": "25c9f94d-72b7-491c-b457-d2fecf0aa2fe"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R700",
+          "pos": {
+            "x": 196.3011,
+            "y": 107.3036
+          },
+          "uuid": "2661eb3b-6e9e-4151-a437-7f6f80df2fb5"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'SOD-123' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint D1000",
+          "pos": {
+            "x": 175.9511,
+            "y": 137.45467
+          },
+          "uuid": "26683ec5-be8c-4306-a249-534ff854c7a5"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R400",
+          "pos": {
+            "x": 93.0711,
+            "y": 111.9036
+          },
+          "uuid": "29e603db-b303-4952-828b-dabe4b3db10d"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C901",
+          "pos": {
+            "x": 201.91006,
+            "y": 136.84917
+          },
+          "uuid": "2aa96fe7-30fe-44cb-8034-b5d702df8635"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C501",
+          "pos": {
+            "x": 132.2247,
+            "y": 115.8536
+          },
+          "uuid": "2bb0c556-3f3c-4e18-99fb-a497c1a87d4f"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'SOD-123' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint D1001",
+          "pos": {
+            "x": 179.05091,
+            "y": 129.8536
+          },
+          "uuid": "2bd3b935-4fe6-4d93-98e0-4f6bbd3c137b"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'SOIC8' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint U700",
+          "pos": {
+            "x": 195.7011,
+            "y": 111.10996
+          },
+          "uuid": "2c00ea16-6019-497f-b343-52cb47c1d13b"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R801",
+          "pos": {
+            "x": 186.0011,
+            "y": 123.7436
+          },
+          "uuid": "2cfc7afc-2c0c-4ee2-a7b2-7bb8230b5fc9"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C1206' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C603",
+          "pos": {
+            "x": 163.4011,
+            "y": 91.2536
+          },
+          "uuid": "2d07e163-410f-4d7c-9b31-82871b4cc2a6"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C508",
+          "pos": {
+            "x": 133.2011,
+            "y": 128.65589
+          },
+          "uuid": "2e6da983-3c11-40c8-979a-ae9c39f9b9fc"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C1006",
+          "pos": {
+            "x": 166.0511,
+            "y": 125.8536
+          },
+          "uuid": "2f656824-feb3-40b6-be22-50adf9b9c142"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C408",
+          "pos": {
+            "x": 132.9916,
+            "y": 71.5236
+          },
+          "uuid": "31762918-0d1f-43ce-b8f7-4c903e61dc4d"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C407",
+          "pos": {
+            "x": 103.6411,
+            "y": 106.7736
+          },
+          "uuid": "33a1d761-fad6-4a26-b167-4d55411685d3"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C1111",
+          "pos": {
+            "x": 158.50061,
+            "y": 117.9293
+          },
+          "uuid": "357a0604-3846-4eff-9a29-209b73c9c8d4"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C1206' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C800",
+          "pos": {
+            "x": 196.3011,
+            "y": 128.40169
+          },
+          "uuid": "35c9b869-bfda-4724-87cd-159afc831b2a"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C1117",
+          "pos": {
+            "x": 161.1511,
+            "y": 143.9036
+          },
+          "uuid": "36a9bafd-6c68-4153-9ee5-eaad697cbe78"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R1206' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint F100",
+          "pos": {
+            "x": 98.9511,
+            "y": 81.1036
+          },
+          "uuid": "387e93d9-1982-49f8-b428-3e7ec5d6ba8d"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R301",
+          "pos": {
+            "x": 125.9011,
+            "y": 69.12166
+          },
+          "uuid": "39d143d6-fb5c-49d7-81d9-c4c8d26a691a"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R1118",
+          "pos": {
+            "x": 168.9511,
+            "y": 109.2414
+          },
+          "uuid": "3b6c2a6b-c8c7-4a33-ad68-c3cce01fce59"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C1206' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C1000",
+          "pos": {
+            "x": 167.6011,
+            "y": 131.79699
+          },
+          "uuid": "3bef46c2-f5d1-453e-b6a1-5ba8511d432b"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R906",
+          "pos": {
+            "x": 203.57901,
+            "y": 143.1536
+          },
+          "uuid": "3d631f19-0ea5-4334-a4d2-4d298a27222b"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C112",
+          "pos": {
+            "x": 87.4511,
+            "y": 80.3036
+          },
+          "uuid": "3dd037c8-4aeb-4d54-a204-97df4d8e9cfa"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C401",
+          "pos": {
+            "x": 116.3593,
+            "y": 78.01416
+          },
+          "uuid": "3e8a4f0b-7a10-477f-8598-1e0444bee62f"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R600",
+          "pos": {
+            "x": 169.01702,
+            "y": 98.5536
+          },
+          "uuid": "41a4fbf4-f301-46f8-8133-04d210b37feb"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C503",
+          "pos": {
+            "x": 102.3911,
+            "y": 111.5036
+          },
+          "uuid": "42ae6c04-3883-44d9-85d4-23c9543f2685"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'VSSOP8_DCU' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint U1002",
+          "pos": {
+            "x": 170.3011,
+            "y": 138.8036
+          },
+          "uuid": "43df9e65-fc85-46cf-9043-ea49e8e84d7a"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R303",
+          "pos": {
+            "x": 169.4511,
+            "y": 79.1536
+          },
+          "uuid": "4476da3a-bc54-409d-a039-b18d34e84070"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R402",
+          "pos": {
+            "x": 129.04146,
+            "y": 69.52078
+          },
+          "uuid": "44f5ff75-4fbe-4922-8b1b-10c0a540993d"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R601",
+          "pos": {
+            "x": 169.0011,
+            "y": 75.9536
+          },
+          "uuid": "44faf300-cef4-4322-9a13-7843c2bd07b3"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'TSSOP14_PW' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint U306",
+          "pos": {
+            "x": 141.44625,
+            "y": 70.71264
+          },
+          "uuid": "484f7850-f87e-4344-80ac-19f38e2d03ca"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R302",
+          "pos": {
+            "x": 164.3011,
+            "y": 82.3536
+          },
+          "uuid": "4a6cbe43-4182-4a6b-9d8c-af0f441c8978"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R300",
+          "pos": {
+            "x": 127.3011,
+            "y": 66.3536
+          },
+          "uuid": "4b4109ca-a0ed-489c-8da5-540cc29d5f27"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R802",
+          "pos": {
+            "x": 192.80365,
+            "y": 119.77194
+          },
+          "uuid": "4b84522f-a4dc-4381-8510-d29bdd2b3cdc"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'SHIELD_BMI_S_201_F' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint SH500",
+          "pos": {
+            "x": 131.27223,
+            "y": 130.60723
+          },
+          "uuid": "4ebc0077-503e-4fc8-ad99-4ccd819e7391"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R702",
+          "pos": {
+            "x": 193.56721,
+            "y": 104.1536
+          },
+          "uuid": "4f4d662f-b486-4a13-a395-5b5e63f987c6"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R504",
+          "pos": {
+            "x": 122.95016,
+            "y": 116.06374
+          },
+          "uuid": "515e2fd9-a2e3-4779-bc2a-f2409594e2e2"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R1110",
+          "pos": {
+            "x": 155.3011,
+            "y": 145.8536
+          },
+          "uuid": "52922850-653b-4b5f-aabd-634e5161e631"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R1012",
+          "pos": {
+            "x": 175.7511,
+            "y": 113.47186
+          },
+          "uuid": "529fbc5a-1d7b-4bc9-9fa9-4c6ff88d049d"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'SOD-123' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint D700",
+          "pos": {
+            "x": 185.1011,
+            "y": 113.90322
+          },
+          "uuid": "5421d014-5207-4af5-9a3f-94633e9e189e"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C506",
+          "pos": {
+            "x": 122.0011,
+            "y": 119.1079
+          },
+          "uuid": "56ab3fd5-2f6a-4796-9832-6430dc6d5892"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C703",
+          "pos": {
+            "x": 200.7511,
+            "y": 115.7536
+          },
+          "uuid": "56bb7220-d607-42b2-a0ad-191e3152c0c6"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R1206' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R804",
+          "pos": {
+            "x": 201.1011,
+            "y": 128.9536
+          },
+          "uuid": "59135503-e5df-4d69-902b-557299620ac7"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R1100",
+          "pos": {
+            "x": 165.6511,
+            "y": 122.2036
+          },
+          "uuid": "5a82e0e4-721c-4fac-9856-bbced6ada387"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C904",
+          "pos": {
+            "x": 201.885,
+            "y": 133.3755
+          },
+          "uuid": "5c0edc74-977f-4ea7-92b1-acfa55cb5282"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R1000",
+          "pos": {
+            "x": 164.8011,
+            "y": 115.3536
+          },
+          "uuid": "5c9bf885-4cfe-4d4b-8edd-7a7401b879b3"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'SSOP28_DB' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint U400",
+          "pos": {
+            "x": 122.74907,
+            "y": 75.63528
+          },
+          "uuid": "5cffe20a-0310-470f-954b-67debbd48550"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R1010",
+          "pos": {
+            "x": 173.6011,
+            "y": 147.7536
+          },
+          "uuid": "5d7f97be-097c-4aaf-91bc-bc40dfe84fdb"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R1013",
+          "pos": {
+            "x": 157.9011,
+            "y": 111.39225
+          },
+          "uuid": "5f1dfb2e-3457-42ce-866a-1a81fbada4a2"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'XO_PQFN_2016' does not match copy in library 'V13_ECO'",
+      "items": [
+        {
+          "description": "Footprint Y400",
+          "pos": {
+            "x": 129.38488,
+            "y": 75.44491
+          },
+          "uuid": "5f23463a-3dc3-4a8b-a195-a9d935b3dd39"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'SOIC8' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint U1100",
+          "pos": {
+            "x": 174.2511,
+            "y": 132.45467
+          },
+          "uuid": "64923695-aa08-41e2-b032-7be0cd628f42"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'SOIC8' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint U601",
+          "pos": {
+            "x": 163.84651,
+            "y": 95.86729
+          },
+          "uuid": "657d7857-ebeb-464c-8e9f-034c68a7c427"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R806",
+          "pos": {
+            "x": 189.9011,
+            "y": 113.7536
+          },
+          "uuid": "66c1d197-0400-4a98-a57f-787c8f59d2f0"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R505",
+          "pos": {
+            "x": 120.4011,
+            "y": 122.0036
+          },
+          "uuid": "68edaa75-d6b5-4f0f-a283-b6d3f2e712f2"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R1112",
+          "pos": {
+            "x": 159.9038,
+            "y": 133.2036
+          },
+          "uuid": "6a115e18-45be-412d-9fba-b4dc02e02071"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C1003",
+          "pos": {
+            "x": 165.0511,
+            "y": 143.84823
+          },
+          "uuid": "6c4b0635-8c51-404b-a693-336e8c256a62"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C1206' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C1001",
+          "pos": {
+            "x": 155.2511,
+            "y": 133.0536
+          },
+          "uuid": "6efdf71f-1e1c-465f-82fb-ff4716ca0853"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R506",
+          "pos": {
+            "x": 126.6511,
+            "y": 113.4036
+          },
+          "uuid": "6f2a6122-35c3-4531-bc6c-bafd29a886ab"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C307",
+          "pos": {
+            "x": 132.75415,
+            "y": 75.06909
+          },
+          "uuid": "6fecc0f7-f038-4977-92d1-e9810a316c06"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R1005",
+          "pos": {
+            "x": 158.21201,
+            "y": 108.78354
+          },
+          "uuid": "71744e03-5cb6-415f-9c3f-b58bc3ba63d2"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C902",
+          "pos": {
+            "x": 190.53533,
+            "y": 134.12916
+          },
+          "uuid": "726fb84e-71f1-47a5-9f35-6236636198eb"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'C0805' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint C502",
+          "pos": {
+            "x": 96.7511,
+            "y": 122.0536
+          },
+          "uuid": "75461952-9123-4302-9747-7665f5cdd514"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R701",
+          "pos": {
+            "x": 199.5011,
+            "y": 107.3036
+          },
+          "uuid": "7637949f-5c8f-493a-a59c-b1c8de445b2e"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    },
+    {
+      "description": "Footprint 'R-0603' does not match copy in library 'CM5_Projeto_R6'",
+      "items": [
+        {
+          "description": "Footprint R401",
+          "pos": {
+            "x": 122.7011,
+            "y": 69.12166
+          },
+          "uuid": "79a7c8ff-5ef7-4daa-b027-87989f4698d7"
+        }
+      ],
+      "severity": "warning",
+      "type": "lib_footprint_mismatch"
+    }
+  ]
+}

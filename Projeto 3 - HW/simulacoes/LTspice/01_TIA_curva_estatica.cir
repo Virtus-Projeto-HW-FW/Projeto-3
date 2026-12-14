@@ -1,0 +1,55 @@
+TIA: curva estatica por patamares de corrente nos tres ganhos de JP500
+* Fotodiodo representado por corrente ideal em J500 (PD_RAW); capacidade e fuga do detector nao modeladas.
+* R506 (1 kohm) e C510 (15 pF) formam o filtro de RF da entrada.
+* Patamares de 25 ms apos 100 ms de acomodacao; curva amostrada aos 90% de cada patamar. Nao e uma analise .dc.
+* NORM vai de 0 a 1 em 25 patamares; IMAX e a corrente do ultimo patamar em cada ganho.
+* Projeto CM5 V2.0 (revisao de projeto V2.7), entrada de 12 V no borne J200.
+.include "../modelos/OPA380_TI.lib"
+.include "../modelos/OPAx197_TI.lib"
+.include "../modelos/funcionais.lib"
+.options reltol=1e-5 abstol=1e-12 vntol=1e-6 itl1=300 method=gear
+.temp 27
+V5 AVDD5 0 5
+V33 MCU_3V3 0 3.3
+VP P11 0 11
+VN N11 0 -11
+VSYS V5SYS 0 5.0714932127
+VREFA REF_ADC_RAW 0 2.5
+R400 REF_ADC_RAW REF_ADC 1m
+C400 REF_ADC 0 1u
+C401 REF_ADC 0 100n
+VREFD REF_DAC 0 2.5
+C603 REF_DAC 0 150n
+R506 PD_RAW PD_K 1k
+C510 PD_RAW 0 15p
+R507 PD_K FB_LOW 47.0k
+C508 PD_K FB_LOW 470p
+R500 PD_K FB_NOM 220k
+C500 PD_K FB_NOM 100p
+R508 PD_K FB_HIGH 1.00Meg
+C509 PD_K FB_HIGH 22p
+* JP500: SEL=1 -> pinos 1-2 (47 kohm // 470 pF); SEL=2 -> 3-4 (220 kohm // 100 pF); SEL=3 -> 5-6 (1 Mohm // 22 pF)
+RJP12 FB_LOW TIA_OUT {if(SEL==1,10m,1T)}
+RJP34 FB_NOM TIA_OUT {if(SEL==2,10m,1T)}
+RJP56 FB_HIGH TIA_OUT {if(SEL==3,10m,1T)}
+C501 AVDD5 0 100n
+R501 REF_ADC VDARK_DIV 90.9k
+R502 VDARK_DIV 0 10.0k
+C502 VDARK_DIV 0 1u
+C503 AVDD5 0 100n
+XU501 VDARK_DIV VDARK AVDD5 0 VDARK OPAx197
+XU500 VDARK PD_K AVDD5 0 TIA_OUT OPA380
+R503 TIA_OUT SK_A 10.0k
+R504 SK_A SK_B 10.0k
+C504 SK_A SK_OUT 100n
+C505 SK_B 0 47n
+C506 AVDD5 0 100n
+XU502 SK_B SK_OUT AVDD5 0 SK_OUT OPAx197
+R505 SK_OUT PHOTO_ADC 100
+C507 PHOTO_ADC 0 10n
+.param IMAX={if(SEL==1,100u,if(SEL==2,21u,4.6u))}
+VNORM NORM 0 PWL(0 0 0.12499 0 0.125 0.04 0.14999 0.04 0.15 0.08 0.17499 0.08 0.175 0.12 0.19999 0.12 0.2 0.16 0.22499 0.16 0.225 0.2 0.24999 0.2 0.25 0.24 0.27499 0.24 0.275 0.28 0.29999 0.28 0.3 0.32 0.32499 0.32 0.325 0.36 0.34999 0.36 0.35 0.4 0.37499 0.4 0.375 0.44 0.39999 0.44 0.4 0.48 0.42499 0.48 0.425 0.52 0.44999 0.52 0.45 0.56 0.47499 0.56 0.475 0.6 0.49999 0.6 0.5 0.64 0.52499 0.64 0.525 0.68 0.54999 0.68 0.55 0.72 0.57499 0.72 0.575 0.76 0.59999 0.76 0.6 0.8 0.62499 0.8 0.625 0.84 0.64999 0.84 0.65 0.88 0.67499 0.88 0.675 0.92 0.69999 0.92 0.7 0.96 0.72499 0.96 0.725 1 0.74999 1 0.75 1)
+BIPD PD_RAW 0 I={IMAX*V(NORM)}
+.step param SEL list 1 2 3
+.tran 100u 0.75 0 100u
+.end

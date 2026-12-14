@@ -1,0 +1,25 @@
+Buck: estagio de potencia com PWM fixo a partir de 12 V
+* Modelo didatico em malha aberta; nao e macromodelo do AP64501 e nao valida compensacao R204/C208/C209, partida ou EMI.
+* Frequencia de 570 kHz e resistencias das chaves adotadas como hipoteses; L200 = XAL7070-682 (6,8 uH, DCR tipica 17,8 mohm).
+* C205 a C207 com valor nominal; a reducao de capacitancia com a tensao continua nao esta modelada.
+* Projeto CM5 V2.0 (revisao de projeto V2.7), entrada de 12 V no borne J200.
+.temp 27
+VEXT VIN_P 0 12
+.param FSW=570k D=0.8*(1+118k/22.1k)/12
+VPWM PWM 0 PULSE(0 1 0 2n 2n {D/FSW} {1/FSW})
+BLOW PWM_N 0 V={1-V(PWM)}
+SHS VIN_P BUCK_SW PWM 0 HS
+SLS BUCK_SW 0 PWM_N 0 LS
+.model HS SW(Ron=0.045 Roff=1e9 Vt=0.5 Vh=0)
+.model LS SW(Ron=0.020 Roff=1e9 Vt=0.5 Vh=0)
+L200 BUCK_SW L_OUT 6.8u IC=1
+RL_DCR L_OUT V5SYS 0.0178
+RESR V5SYS COUT 0.01
+C205 COUT 0 22u IC=5.071493
+C206 COUT 0 22u IC=5.071493
+C207 COUT 0 22u IC=5.071493
+R202 V5SYS BUCK_FB 118k
+R203 BUCK_FB 0 22.1k
+ILOAD V5SYS 0 PWL(0 1 1m 1 1.001m 2)
+.tran 20n 2m 0 20n uic
+.end

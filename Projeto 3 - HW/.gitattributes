@@ -1,0 +1,29 @@
+* text=auto
+# Arquivos do Altium e dados de fabricação: guardar exatamente como gerados (sem conversão de fim de linha)
+*.PcbDoc binary
+*.PcbLib binary
+*.SchDoc binary
+*.SchDot binary
+*.PrjPcb -text
+*.BomDoc -text
+*.OutJob -text
+*.drc -text
+*.csv -text
+*.gbr -text
+*.drl -text
+*.kicad_pcb -text
+*.kicad_pro -text
+*.kicad_dru -text
+# Documentos, imagens e modelos
+*.docx binary
+*.pptx binary
+*.pdf binary
+*.xlsx binary
+*.png binary
+*.jpg binary
+*.mp4 binary
+*.zip binary
+*.glb binary
+*.step -text
+*.stp -text
+hardware/fabricacao/PCBWay_V2_7/referencia/** -text

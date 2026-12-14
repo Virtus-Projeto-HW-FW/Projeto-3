@@ -1,0 +1,41 @@
+{
+  "SHA256_PcbDoc": "f09a7dfe4039a0f76fad544eeaec6d329825537e11abb9d478cadf45061da654",
+  "escolha": "Kit externo Raspberry Pi SC0480 no U.FL",
+  "config": "/boot/firmware/config.txt",
+  "linha": "dtparam=ant2",
+  "janela_verificada_mm": [
+    22.3,
+    38.8,
+    37.3,
+    46.8
+  ],
+  "cobre_na_janela_mm2": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "32": 0
+  },
+  "projecao_antena_interna_mm": [
+    24.46,
+    40.8,
+    35.12,
+    46.06
+  ],
+  "projecao_UFL_mm": [
+    21.3,
+    41.1,
+    24.3,
+    44.2
+  ],
+  "mapeamento": "Revisão independente fornecida, ajuste em 200 pinos, resíduo máximo 0,06 mm e desvio dos centros dos furos até 0,08 mm.",
+  "referencia": "https://github.com/schlae/cm5-reveng",
+  "afastamento_interno_de_10_mm_atendido": false,
+  "tratamento": "Resolvido no projeto pela opção externa. Seleção no sistema e instalação física pendentes na montagem.",
+  "folga_horizontal_ate_cobre_mm": {
+    "1": 0.92,
+    "2": 0.741,
+    "3": 0.741,
+    "32": 0.92
+  },
+  "datasheet": "https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf"
+}

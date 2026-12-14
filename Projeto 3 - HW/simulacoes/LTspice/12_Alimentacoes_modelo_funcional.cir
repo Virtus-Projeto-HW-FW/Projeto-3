@@ -1,0 +1,55 @@
+Alimentacoes: regime estatico a partir da entrada de 12 V
+* Reguladores e TMR funcionais; Iadj=0, sem limites de corrente, perdas internas, estabilidade, ruido ou temperatura.
+* Resistencias de passagem, quedas minimas e cargas sao hipoteses do modelo, indicadas abaixo.
+* D201 (SMBJ13A) nao esta modelado: comeca a conduzir perto de 14,4 V e limita a faixa util de entrada.
+* Projeto CM5 V2.0 (revisao de projeto V2.7), entrada de 12 V no borne J200.
+.temp 27
+VEXT EXT_P12 0 12
+* F200 + Q200 (P-MOSFET contra inversao): 30 mohm no total
+RPATH EXT_P12 VIN_P 0.03
+C200 VIN_P 0 10u
+C201 VIN_P 0 10u
+* F220 + U220 (TMR 3-1223): +/-15 V para entrada a partir de 9 V; rampa linear abaixo disso
+RF220 VIN_P VIN_DC 0.05
+C220 VIN_DC 0 10u
+BTMRP TMRP 0 V={15*min(max(V(VIN_DC)/9,0),1)}
+RTMRP TMRP INT_P15 0.5
+BTMRN TMRN 0 V={-15*min(max(V(VIN_DC)/9,0),1)}
+RTMRN TMRN INT_N15 0.5
+C210 INT_P15 0 10u
+C222 0 INT_N15 10u
+* F201 (250 mA) no ramo negativo
+RF201 INT_N15 VIN_N 0.7
+C212 VIN_N 0 10u
+* U210 LM317 e U211 LM337: queda minima de 2 V
+B317 POS_INT 0 V={min(max(V(INT_P15)-2,0),max(1.25+V(ADJ_POS),0))}
+R317 POS_INT REG_P11 0.05
+R210 REG_P11 ADJ_POS 120
+R211 ADJ_POS 0 931
+C211 REG_P11 0 10u
+R214 REG_P11 P11 1m
+B337 NEG_INT 0 V={max(min(V(VIN_N)+2,0),min(V(ADJ_NEG)-1.25,0))}
+R337 NEG_INT REG_N11 0.05
+R212 REG_N11 ADJ_NEG 120
+R213 ADJ_NEG 0 931
+C213 0 REG_N11 10u
+R215 REG_N11 N11 1m
+* U212 LT1763-5 alimentado por VIN_P atraves de FB210: queda minima de 0,3 V
+RFB210 VIN_P VIN_A_FILT 0.15
+C214 VIN_A_FILT 0 10u
+B1763 LDO_INT 0 V={min(max(V(VIN_A_FILT)-0.3,0),5)}
+R1763 LDO_INT REG_A5 0.05
+C215 REG_A5 0 10u
+R216 REG_A5 AVDD5 1m
+C217 AVDD5 0 1u
+* U213 TLV75533 alimentado por AVDD5: queda minima de 0,25 V
+B755 LDO3_INT 0 V={min(max(V(AVDD5)-0.25,0),3.3)}
+R755 LDO3_INT PER_3V3 0.05
+C218 PER_3V3 0 1u
+* Cargas representativas
+ILPOS P11 0 20m
+ILNEG 0 N11 20m
+IL5 AVDD5 0 30m
+IL3 PER_3V3 0 15m
+.dc VEXT 6 15 0.05
+.end
